@@ -15,9 +15,24 @@
     <div class="product-buy">{{ amazon_button(c) }}</div>
   </div>
   <p class="product-note"><strong>Why it&rsquo;s here:</strong> {{ c.why }}</p>
+  {% if c.compact %}
+  {# compact layout (long gift guides): the caveat stays visible, details fold away #}
+  <p class="product-consider"><strong>Worth knowing:</strong> {{ c.consider }}</p>
+  <details class="product-more">
+    <summary>{{ 'About the book' if c.icon in ('book', 'journal') else 'Maker&rsquo;s details'|safe }} &middot; good for</summary>
+    {{ product_details(c) }}
+  </details>
+  {% else %}
+  {{ product_details(c) }}
+  <p class="product-consider"><strong>Worth knowing:</strong> {{ c.consider }}</p>
+  {% endif %}
+</section>
+{% endmacro %}
+
+{% macro product_details(c) %}
   <div class="product-details">
     <div>
-      <p class="product-label">{{ 'About the book' if c.icon == 'book' else 'From the maker&rsquo;s listing'|safe }}</p>
+      <p class="product-label">{{ 'About the book' if c.icon in ('book', 'journal') else 'From the maker&rsquo;s listing'|safe }}</p>
       <ul class="product-features">
         {% for f in c.facts_list %}<li>{{ f }}</li>{% endfor %}
       </ul>
@@ -29,8 +44,6 @@
       </ul>
     </div>
   </div>
-  <p class="product-consider"><strong>Worth knowing:</strong> {{ c.consider }}</p>
-</section>
 {% endmacro %}
 
 {# ----------------------------------------------------------------- shortlist #}

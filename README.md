@@ -72,7 +72,8 @@ hero_alt: "Görselin dürüst tarifi"
 video: cabin-10h                     # data/videos.yaml anahtarı
 video_fallback: fireplace-10h        # ana video henüz yayında değilse
 video_note: "Videonun üstündeki tek cümle"
-products: [mask, earplugs, throw]    # 3–7 ürün, data/products.yaml anahtarları
+products: [mask, earplugs, throw]    # 3–7 ürün, data/products.yaml anahtarları (compact: true ile en çok 12)
+compact: true                        # isteğe bağlı, uzun hediye rehberleri: kartta ayrıntılar katlanır, mobilde listeler sıkışır
 cards:                               # HER ürün için, bu rehbere özel kart metni (zorunlu)
   mask:
     pick: "Kısa liste etiketi (kime/ne için)"
@@ -129,7 +130,7 @@ related: [slug1, slug2, slug3]
 
 ## Ürün ekleme
 
-`data/products.yaml` içine yeni bir anahtar ekleyin: `asin`, `name`, `type`, `icon` (mask, earplugs, fan, sunrise, blanket, throw, saltlamp, diffuser, necklight, candles, sleepphones, book) ve `facts` (kimlik: metin; üreticinin sayfasında doğrulanmış, "the maker lists…" diliyle). Kart metinleri (`pick`, `why`, `good_for`, `consider`) ürünün geçtiği her rehberde ayrı yazılır. Kitaplar için `format: Paperback/Hardcover`. Yeni ikon gerekirse `tools/icons.py` içindeki `ART` sözlüğüne 64×64 çizgi çizimi ekleyin.
+`data/products.yaml` içine yeni bir anahtar ekleyin: `asin`, `name`, `type`, `icon` (mask, earplugs, fan, sunrise, blanket, throw, saltlamp, diffuser, necklight, candles, sleepphones, book, popcorn, cards, journal) ve `facts` (kimlik: metin; üreticinin sayfasında doğrulanmış, "the maker lists…" diliyle). Kart metinleri (`pick`, `why`, `good_for`, `consider`) ürünün geçtiği her rehberde ayrı yazılır. Kitaplar için `format: Paperback/Hardcover`. Yeni ikon gerekirse `tools/icons.py` içindeki `ART` sözlüğüne 64×64 çizgi çizimi ekleyin.
 
 ## Videolar ve prömiyerler
 

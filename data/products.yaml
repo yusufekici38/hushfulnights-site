@@ -234,3 +234,58 @@ astro:
     f1: Short chapters you can finish in one sitting
     f2: Small, pocketable hardcover
     f3: Plain-English explanations of big ideas
+
+# --- added 28.12.2026 for the Valentine's guide (ASIN evidence: VALENTINES_ASIN_KANIT.md)
+popper:
+  asin: B00006IUWA
+  name: Presto PopLite Hot Air Popper (04820)
+  type: Hot air popcorn popper
+  icon: popcorn
+  facts:
+    cups: Pops up to 18 cups of popcorn in less than 2 1/2 minutes, per the maker
+    air: Pops with hot air rather than oil
+    butter: The butter melter on top doubles as a measuring cup
+    chute: A chute sends the popcorn straight into your bowl
+
+strangers:
+  asin: B0B7V56B7H
+  name: "WE'RE NOT REALLY STRANGERS: Couples Edition"
+  type: Conversation card game for two
+  icon: cards
+  facts:
+    cards: 150 conversation cards across three levels of questions, plus wildcards
+    players: Made for two players who are already a couple
+    length: The maker suggests a few cards in 10 to 15 minutes, or all three levels for a longer night
+
+qanda:
+  asin: 0593578090
+  name: "Our Q&A a Day (Hearts): 3-Year Journal for 2 People"
+  type: Guided journal for two
+  format: Hardcover
+  icon: journal
+  facts:
+    daily: One question a day, with room for both partners to write a sentence or two
+    years: Each question comes back the next year, so the journal covers three years
+    size: 368-page hardcover, about 5.5 x 7 in
+
+lovepoems:
+  asin: 0679429069
+  name: Love Poems (Everyman's Library Pocket Poets)
+  type: Book · Poetry anthology
+  format: Hardcover
+  icon: book
+  facts:
+    range: Love poems from around the world and across the centuries, from Sappho to Auden
+    poets: Includes Shakespeare, John Donne, Christina Rossetti and Edna St. Vincent Millay
+    pocket: Small cloth-bound hardcover, about 4 x 6 in, with a ribbon marker
+
+hygge:
+  asin: 0062658808
+  name: The Little Book of Hygge by Meik Wiking
+  type: Book · Danish cozy living
+  format: Hardcover
+  icon: book
+  facts:
+    idea: An introduction to hygge, the Danish idea of cozy living and togetherness
+    practical: Practical ideas, from choosing the right lighting to hosting a hygge get-together
+    size: 240-page hardcover

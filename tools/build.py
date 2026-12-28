@@ -232,7 +232,7 @@ class Renderer:
                 facts.append(p["facts"][fid])
             else:
                 err(f"{g['slug']}: cards.{p['key']}.facts: unknown fact id {fid}")
-        return {**p, "index": index, "pick": c.get("pick", p["type"]),
+        return {**p, "index": index, "compact": bool(g.get("compact")), "pick": c.get("pick", p["type"]),
                 "why": Markup(self.links(inline_md(c.get("why", "")), g["slug"])),
                 "facts_list": facts, "good_for": c.get("good_for") or [],
                 "consider": Markup(self.links(inline_md(c.get("consider", "")), g["slug"])),
@@ -404,8 +404,11 @@ def build(as_of: dt.datetime) -> int:
         g["updated"] = to_date(fm.get("updated", g["date"]))
         g["also_in"] = fm.get("also_in") or []
         g["products"] = fm.get("products") or []
-        if not 3 <= len(g["products"]) <= 7:
-            err(f"{slug}: needs 3-7 products (has {len(g['products'])})")
+        # 3-7 picks; long gift guides may go up to 12, but only with the compact card layout
+        max_products = 12 if fm.get("compact") else 7
+        if not 3 <= len(g["products"]) <= max_products:
+            err(f"{slug}: needs 3-{max_products} products (has {len(g['products'])})"
+                + ("" if fm.get("compact") else "; set 'compact: true' for a longer gift guide"))
         g["video"] = site.video_for([fm.get("video"), fm.get("video_fallback")])
         g["hero_video"] = next((v for v in site.videos.values() if v.get("poster") == fm.get("hero")), None)
         if fm.get("hero") == "train-lamp":

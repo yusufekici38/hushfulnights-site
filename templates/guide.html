@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% import "partials.html" as ui_ %}
-{% block body_class %}page-guide{% endblock %}
+{% block body_class %}page-guide{% if g.get('compact') %} guide-compact{% endif %}{% endblock %}
 {% block main %}
 <article class="guide" aria-labelledby="guide-title">
   <header class="guide-head wrap">
@@ -43,12 +43,13 @@
       {{ g.html|safe }}
     </div>
     <div class="guide-after">
+      {% if g.get('compact') %}<p class="picks-back"><a class="btn btn-quiet btn-jump btn-back" href="#picks">Back to the {{ g.products|length }} picks <span class="jump-arrow" aria-hidden="true">{{ ui('arrow') }}</span></a></p>{% endif %}
       {{ ui_.picks_summary(g.cards_ctx) }}
       <section class="faq" aria-labelledby="faq">
         <h2 id="faq">Questions, answered</h2>
         <div class="faq-list">
           {% for f in g.faq_html %}
-          <details{% if loop.first %} open{% endif %}>
+          <details{% if loop.first and not g.get('compact') %} open{% endif %}>
             <summary>{{ f.q }}</summary>
             <p>{{ f.a }}</p>
           </details>

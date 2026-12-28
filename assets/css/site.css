@@ -1051,6 +1051,70 @@ main > .section:last-child { padding-bottom: 0; }
 .footer-legal .footer-disclosure { color: var(--text-2); font-size: var(--step--1); }
 .footer-legal .footer-disclosure strong { color: var(--text); }
 
+/* ---------- Compact guide (long gift guides: front matter `compact: true`) ----------
+   Cards keep name, Amazon button, "Why it's here" and "Worth knowing" in view;
+   the maker's facts and "Good for" fold into a <details>. On phones the lists,
+   related guides, Pinterest box and footer also tighten up. */
+.product-more { border-top: 1px solid var(--line); }
+.product-more summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  min-height: 2.75rem; padding-top: 0.15rem; cursor: pointer; list-style: none;
+  font: 600 var(--step--2)/1.3 var(--font-sans); letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-3);
+}
+.product-more summary::-webkit-details-marker { display: none; }
+.product-more summary::after { content: "+"; font: 400 1.35rem/1 var(--font-sans); letter-spacing: 0; color: var(--amber); }
+.product-more[open] summary::after { content: "\2212"; }
+.product-more summary:hover { color: var(--text-2); }
+.product-more .product-details { padding-bottom: 0.4rem; }
+.guide-compact .product { padding-bottom: 0.55rem; }
+.picks-back { display: none; }
+.btn-back .ui-icon { transform: rotate(-90deg); }
+.guide-compact .product-consider { border-top: 0; padding-top: 0; }
+@media (max-width: 29.99rem) {
+  .guide-compact .product { margin-block: 1.2em !important; padding: 1rem 1rem 0.35rem; }
+  .guide-compact .product > * + * { margin-top: 0.65rem; }
+  .guide-compact .product-head { grid-template-columns: minmax(0, 1fr); }
+  .guide-compact .product-art { display: none; }
+  .guide-compact .product h3 { font-size: 1.3rem; }
+  .guide-compact .product-type { display: none; }
+  .guide-compact .product-buy { margin-top: 0.5rem; }
+  .guide-compact .product-note { padding: 0.6rem 0.8rem; line-height: 1.5; }
+  .guide-compact .product-consider { line-height: 1.5; }
+  .guide-compact .prose > * + * { margin-top: 0.95em; }
+  .guide-compact .prose > p { line-height: 1.62; }
+  .guide-compact .prose h2 { font-size: 1.55rem; margin-top: 1.45em; }
+  /* short list: Amazon button beside the name */
+  .guide-compact .shortlist li { grid-template-columns: minmax(0, 1fr) auto; column-gap: 0.7rem; }
+  .guide-compact .sl-jump { grid-template-columns: minmax(0, 1fr); }
+  .guide-compact .sl-jump .art-icon, .guide-compact .shortlist .sl-buy .ui-icon { display: none; }
+  .guide-compact .shortlist { padding-inline: 0.95rem; }
+  .guide-compact .shortlist .sl-buy {
+    justify-self: end; margin-left: 0; max-width: 6.2rem; min-height: 2.75rem;
+    flex-wrap: wrap; justify-content: center; row-gap: 0; padding: 0.3rem 0.75rem; text-align: center;
+  }
+  /* phones: the short list at the top already carries every Amazon link, so the
+     end-of-guide list becomes a single jump back up (it stays on wider screens) */
+  .guide-compact .picks-summary { display: none; }
+  .guide-compact .picks-back { display: block; margin-top: 2.2rem; }
+  .guide-compact .faq { margin-top: 2.5rem; }
+  /* related guides as compact rows */
+  .guide-compact .related { margin-top: 3rem; }
+  .guide-compact .related .cards { gap: 0.8rem; margin-top: 1.1rem; }
+  .guide-compact .related .card { flex-direction: row; }
+  .guide-compact .related .card .media { flex: 0 0 6.5rem; aspect-ratio: auto; }
+  .guide-compact .related .card-body { padding: 0.85rem 0.95rem; gap: 0.35rem; }
+  .guide-compact .related .card :is(h2, h3) { font-size: 1.05rem; }
+  .guide-compact .related .card-dek { display: none; }
+  .guide-compact .related .card .eyebrow { display: none; }
+  /* Pinterest box: small pin beside the text */
+  .guide-compact .pin-save { grid-template-columns: 6rem minmax(0, 1fr); gap: 1rem; align-items: start; padding: 1.1rem; margin-top: 2.5rem; }
+  .guide-compact .pin-save .pin-img { width: 6rem; }
+  .guide-compact .pin-save h2 { font-size: 1.25rem; }
+  .guide-compact .pin-save .actions { gap: 0.5rem; margin-top: 0.9rem; }
+  /* footer: link groups side by side */
+  .guide-compact .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.8rem 1.2rem; }
+}
+
 /* ---------- Print ---------- */
 @media print {
   body::after, .site-header, .disclosure-band .ui-icon, .toc, .pin-save, .related, .site-footer nav, .hero-foot { display: none !important; }
