@@ -1,9 +1,9 @@
 ---
 title: "How to Sleep on a Night Train, Bus or Plane: A 5-Item Sleep Kit"
 short_title: How to Sleep on a Night Train, Bus or Plane
-seo_title: "How to Sleep on a Plane, Train or Bus: 5-Item Kit"
+seo_title: "How to Sleep on an Overnight Train or Bus (5-Item Kit)"
 slug: night-train-nap-kit
-description: "How to sleep on a plane, night train or bus: a 5-item sleep kit for blocking light, softening noise, staying warm and reading without waking anyone."
+description: "How to sleep on an overnight bus, night train or red-eye flight: a 5-item kit for light, noise and cold, plus seat and bunk tips and a settling routine."
 dek: "You can't dim the corridor lights or quiet the engine. You can pack a small pouch that does most of the work for you."
 category: night-journeys
 also_in:
@@ -101,11 +101,11 @@ pins:
   title: Long Flight? Pack These 5 Things to~Sleep
   subtitle: A small sleep kit for the red-eye
 keywords:
-- how to sleep on a plane
-- long flight essentials
-- night train sleep tips
-- sleeping on a night bus
-- travel sleep kit
+- "how to sleep on an overnight bus"
+- "how to sleep on a night train"
+- "sleeper train tips"
+- "how to sleep on a red-eye flight"
+- "travel sleep kit"
 faq:
 - q: What is the one thing to pack if I can only bring one?
   a: A contoured sleep mask. Light is the hardest thing to control in a carriage or cabin, and a mask with eye cups blocks it without pressing on your eyes. It also packs flat into a coat pocket.
@@ -115,6 +115,10 @@ faq:
   a: Set a vibrating alarm on your phone or watch and keep it on your body, not in a bag. On sleeper trains, the attendant usually knows your stop, so it is worth telling them when you board.
 - q: Are foam earplugs reusable?
   a: Soft foam plugs are designed for short-term use. A 50-pair jar makes it easy to start each trip with a fresh pair and keep a spare in your bag.
+- q: "Is a window or aisle seat better for sleeping on a bus or plane?"
+  a: "For sleeping, a window seat usually wins: you have something to lean against and nobody needs you to stand up when they pass. An aisle seat suits people who get up often. Either way, rows beside doors, restrooms and the galley stay the busiest and brightest at night."
+- q: "Which bunk is best on a sleeper train?"
+  a: "It depends on what matters to you. A lower bunk is easier to climb in and out of at night and keeps your bag within reach. An upper bunk puts you above the comings and goings of the compartment. Whichever you get, keep the sleep kit in the bunk with you."
 related:
 - rain-fire-or-train-sleep-sounds
 - white-noise-machine-vs-sound-videos
@@ -150,7 +154,7 @@ You can't quiet the carriage. You can choose what you hear inside it.
 
 Some people prefer silence; others find total quiet makes every small noise stand out. If you are in the second group, the answer is not blocking sound but covering it with something steady and familiar, like rain on a window or a fire in the next room.
 
-Regular earbuds are uncomfortable the moment your head leans against anything. Sleep headphones solve that by hiding thin speakers inside a soft headband or mask, so you can lie on your side, rest against the window and still hear your sound. Download a long ambience before you leave: tunnels, mountains and airplane mode all have a way of interrupting streams at the worst moment.
+Regular earbuds are uncomfortable the moment your head leans against anything. Sleep headphones solve that by hiding thin speakers inside a soft headband or mask, so you can lie on your side, rest against the window and still hear your sound. Download a long ambience before you leave: tunnels, mountains and airplane mode all have a way of interrupting streams at the worst moment. Not sure which sound to pick? Our guide to [rain, fire or train sounds](guide:rain-fire-or-train-sleep-sounds) compares how each one behaves.
 
 [[product sleepphones]]
 
@@ -182,15 +186,15 @@ The same five items work everywhere, but the order you reach for them changes.
 
 ### Sleeper train
 
-In a bunk you can lie flat, which makes everything easier. Light is the main issue: check whether your compartment has a blind for the door window, and use the mask anyway. Keep the pouch on the bunk with you, not in the luggage rack, so you are not climbing down in the dark.
+In a bunk you can lie flat, which makes everything easier. Light is the main issue: check whether your compartment has a blind for the door window, and use the mask anyway. Keep the pouch on the bunk with you, not in the luggage rack, so you are not climbing down in the dark. If you can choose, a lower bunk is easier to get in and out of at night; an upper bunk sits above the comings and goings of the compartment.
 
 ### Night bus
 
-Choose a window seat on the side away from the afternoon sun if you board in daylight, and lean into the window with the folded throw as a cushion. Streetlights sweep past all night, so the mask matters more here than anywhere.
+Choose a window seat on the side away from the afternoon sun if you board in daylight, and lean into the window with the folded throw as a cushion. Streetlights sweep past all night, so the mask matters more here than anywhere. A seat toward the middle of the bus, between the wheels, usually rides more smoothly than one over the rear axle, and seats away from the door and the restroom see less foot traffic.
 
 ### Long-haul flight
 
-On a plane the noise never stops, so decide early whether you want silence (earplugs) or a chosen sound (headphones). Keep your seatbelt fastened over the blanket so the crew does not need to wake you to check it.
+On a plane the noise never stops, so decide early whether you want silence (earplugs) or a chosen sound (headphones). A window seat gives you a wall to lean on and nobody climbing past; rows beside the galley and the restrooms stay busy and bright all night. Keep your seatbelt fastened over the blanket so the crew does not need to wake you to check it.
 
 :::tip
 Make it a pouch, not a list. Mask, earplugs, headphones and a charging cable in one small bag that lives in your coat pocket means you can settle in within a minute of sitting down.

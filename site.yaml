@@ -9,6 +9,7 @@ base_url: https://hushfulnights.com          # canonical origin, no trailing sla
 language: en-US
 locale: en_US
 tagline: Cozy nights, softly made.
+home_title: "Hushful Nights: Sleep Ambiences and Cozy Night-In Guides"   # <title> of the home page (60 max)
 description: >-
   Ten-hour rain, fireplace and night-journey ambiences, plus calm, honest guides
   to the light, warmth and quiet that make an evening feel cozy.
@@ -35,6 +36,11 @@ youtube_subscribe_url: https://www.youtube.com/@hushfulnights?sub_confirmation=1
 pinterest_url: https://www.pinterest.com/hushfulnights/
 pinterest_domain_verify: "2bd25213bec6d2ac3b253370c036f2bb"   # Pinterest > Settings > Claim website
 tidbit_url: https://www.youtube.com/@tidbittheater
+
+# --- Search engines ------------------------------------------------------------
+# IndexNow key (Bing, Yandex, Seznam, Naver, Yep). build.py publishes it as /<key>.txt and
+# tools/indexnow.py pings changed URLs after each deploy. Public by design; 8-128 chars [A-Za-z0-9-].
+indexnow_key: 16ca916602c44cf1555220e12b555215
 
 # --- Editorial ----------------------------------------------------------------
 author_name: The Hushful Nights team
@@ -64,6 +70,8 @@ nav:
 categories:
   - slug: sleep-atmosphere
     name: Sleep Atmosphere
+    seo_title: "Sleep Atmosphere Guides: Sound, Light and Darkness"
+    meta_description: "Guides to a calmer bedroom at night: choosing sleep sounds, white noise machines vs sound videos, warm low lighting and a cozy evening routine."
     icon: moon
     image: bedroom-night
     videos: [train-pov-1h, flight-10h]
@@ -73,6 +81,8 @@ categories:
       what you hear, how dark it gets and how the last hour before bed feels.
   - slug: cozy-home
     name: Cozy Home
+    seo_title: "Cozy Home Guides: Warm Light and Winter Nights In"
+    meta_description: "Cozy night-in ideas for home: warm, low lighting, a fireplace evening without a fireplace, a snowed-in winter checklist and soft layers for the sofa."
     icon: home
     image: fireplace-wide
     videos: [fireplace-10h, cabin-10h]
@@ -82,6 +92,8 @@ categories:
       making a room feel like the inside of one of our videos.
   - slug: bedtime-reading
     name: Bedtime Reading
+    seo_title: "Bedtime Reading: Reading Nooks, Book Lights, Books"
+    meta_description: "Everything for the last chapter of the day: cozy reading nook ideas for small spaces, book lights that keep the room dark and nonfiction to read in bed."
     icon: book
     image: nook-armchair
     videos: [train-pov-1h, bus-10h]
@@ -91,6 +103,8 @@ categories:
       the page without lighting the room, and what to read next.
   - slug: night-journeys
     name: Night Journeys
+    seo_title: "Night Travel Sleep Guides: Trains, Buses, Flights"
+    meta_description: "How to sleep on a plane, a night train or an overnight bus: what to pack for light, noise and cold, and the steady sounds that make the trip feel calm."
     icon: train
     image: bus-wide
     videos: [train-10h, bus-10h, flight-10h]
@@ -100,6 +114,8 @@ categories:
       noise in a seat or a bunk, and the sounds that make the trip feel calm.
   - slug: gifts
     name: Gifts
+    seo_title: "Cozy Gift Ideas for a Night In"
+    meta_description: "Cozy gift ideas for people who love staying in: Valentine's gifts for a night in, a date-night-in box and curious nonfiction books for readers."
     icon: gift
     image: gift-red-ribbon
     videos: [fireplace-10h]

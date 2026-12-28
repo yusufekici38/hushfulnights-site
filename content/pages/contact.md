@@ -6,6 +6,7 @@ eyebrow: Say hello
 description: "Get in touch with Hushful Nights: corrections, questions about our guides and videos, or an idea for the next quiet place to fall asleep."
 lede: "Corrections, questions, or an idea for the next scene. We read every message."
 schema_type: ContactPage
+updated: 2026-12-28
 ---
 
 <div class="contact-card">

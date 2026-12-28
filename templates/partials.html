@@ -9,7 +9,8 @@
     <div class="product-art" aria-hidden="true">{{ art(c.icon) }}</div>
     <div class="product-title">
       <p class="product-pick"><span class="product-index">{{ '%02d' % c.index }}</span> {{ c.pick }}</p>
-      <h3 id="p-{{ c.key }}-name">{{ c.name }}</h3>
+      {% set hn = 'h' ~ (c.hlevel if c.hlevel is defined else 3) %}
+      <{{ hn }} class="product-name" id="p-{{ c.key }}-name">{{ c.name }}</{{ hn }}>
       <p class="product-type">{{ c.type }}{% if c.format is defined %} &middot; {{ c.format }}{% endif %}</p>
     </div>
     <div class="product-buy">{{ amazon_button(c) }}</div>

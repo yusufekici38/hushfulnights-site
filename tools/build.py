@@ -84,6 +84,19 @@ def human_date(d: dt.date) -> str:
     return f"{d.strftime('%B')} {d.day}, {d.year}"
 
 
+def iso_stamp(d: dt.date) -> str:
+    """Full ISO 8601 timestamp with time zone (Google and Pinterest prefer it to a bare date).
+    Guides carry dates only, so they are stamped 09:00 TRT, the same time the RSS feed uses."""
+    return dt.datetime.combine(d, dt.time(9, 0), tzinfo=TRT).isoformat()
+
+
+def page_title(title: str, brand: str, limit: int = 60) -> str:
+    """'<title> | Brand' when it fits in ~60 characters (what Google shows before cutting),
+    otherwise the title alone: the keyword part matters more than the brand."""
+    full = f"{title} | {brand}"
+    return full if len(full) <= limit else title
+
+
 def premiere_label(d: dt.datetime) -> str:
     utc = d.astimezone(dt.timezone.utc)
     hour = utc.strftime("%I").lstrip("0") or "12"
@@ -279,8 +292,14 @@ class Renderer:
             if note:
                 err(f"{g['slug']}: move the inline note for {key} into front matter cards.{key}.why")
             c = self.card_ctx(g, p, index[key])
+            # a card that sits under an h3 sub-section (e.g. "The question-asker") gets an h4,
+            # so the outline stays h2 > h3 > h4 instead of the product looking like a sibling section
+            marker = f"<!--HN-product-{i}-->"
+            before = h[:h.find(marker)]
+            last = [lv for lv, attrs in re.findall(r"<h([23])([^>]*)>", before) if 'id="p-' not in attrs]
+            c["hlevel"] = 4 if last and last[-1] == "3" else 3
             ctxs[key] = c
-            h = h.replace(f"<!--HN-product-{i}-->", str(self.macros.product_card(c)))
+            h = h.replace(marker, str(self.macros.product_card(c)))
         g["cards_ctx"] = [ctxs[k] for k in used if k in ctxs]
         for i, (kind, inner) in enumerate(blocks):
             inner_html = Markup(self.links(md_to_html(inner), g["slug"]))
@@ -486,12 +505,20 @@ def build(as_of: dt.datetime) -> int:
 
     org = {
         "@type": "Organization", "@id": site.abs("/#organization"), "name": cfg["name"], "url": site.abs("/"),
+        "description": cfg["description"].strip(),
         "logo": {"@type": "ImageObject", "url": site.abs("/icon-512.png"), "width": 512, "height": 512},
         "sameAs": [cfg["youtube_url"], cfg["pinterest_url"]],
     }
+    if cfg.get("founded"):
+        org["foundingDate"] = str(cfg["founded"])
     website = {"@type": "WebSite", "@id": site.abs("/#website"), "url": site.abs("/"), "name": cfg["name"],
                "description": cfg["description"].strip(), "inLanguage": cfg["language"],
                "publisher": {"@id": site.abs("/#organization")}}
+
+    def graph(*nodes):
+        """Every page carries the Organization and WebSite nodes, so the publisher/isPartOf @id
+        references resolve on the page itself (validators do not follow @ids across pages)."""
+        return [{"@context": "https://schema.org", "@graph": [org, website] + [n for n in nodes if n]}]
 
     def crumbs(items):
         return {"@type": "BreadcrumbList", "itemListElement": [
@@ -537,72 +564,93 @@ def build(as_of: dt.datetime) -> int:
         if lastmod is not None:
             pages_out.append((path, lastmod))
 
-    build_day = as_of.astimezone(TRT).date()
     latest = max(g["updated"] for g in guides.values())
+    # sitemap <lastmod> must only move when a page really changes (Google ignores lastmod that
+    # churns on every build). Never use the build day: the workflow rebuilds every 6 hours.
+    public_video_days = [v["publish"].astimezone(TRT).date() for v in site.videos.values() if v["public"]]
+    latest_video = max(public_video_days, default=latest)
+    for g in ordered:
+        vday = g["video"]["publish"].astimezone(TRT).date() if g["video"] and g["video"]["public"] else g["updated"]
+        g["lastmod"] = max(g["updated"], vday)     # a premiere going live swaps the embedded video
+    latest_any = max([latest_video] + [g["lastmod"] for g in ordered])
+
+    def collection(name, url, items):
+        return {"@type": "CollectionPage", "@id": site.abs(url) + "#page", "name": name, "url": site.abs(url),
+                "isPartOf": {"@id": site.abs("/#website")}, "inLanguage": cfg["language"],
+                "mainEntity": {"@type": "ItemList", "numberOfItems": len(items), "itemListElement": [
+                    {"@type": "ListItem", "position": i + 1, "url": site.abs(x["url"]), "name": x["title"]}
+                    for i, x in enumerate(items)]}}
 
     # home
     home_videos = [site.videos[k] for k in ("train-10h", "fireplace-10h", "cabin-10h", "bus-10h", "flight-10h")]
-    write("/", "home.html", latest, title=f"{cfg['name']}: cozy night ambiences and guides",
+    write("/", "home.html", latest_any, title=cfg.get("home_title") or f"{cfg['name']}: cozy night ambiences and guides",
           description=cfg["description"].strip(), guides=ordered, scene_videos=home_videos,
-          header_overlay=True, preload_image="hero-train",
-          jsonld=[{"@context": "https://schema.org", "@graph": [org, website]}])
+          header_overlay=True, preload_image="hero-train", jsonld=graph())
 
     # guides index + categories
-    write("/guides/", "guides.html", latest, title=f"Guides | {cfg['name']}",
-          description="Calm, practical guides to cozy nights: sleep atmosphere, warm light at home, bedtime reading, night journeys and cozy gifts.",
+    write("/guides/", "guides.html", max(g["lastmod"] for g in ordered),
+          title=page_title("Cozy Night-In Guides: Sleep, Reading, Gifts", cfg["name"]),
+          description="Calm, practical guides to cozy nights in: bedroom lighting, sleep sounds, reading nooks, "
+                      "night-travel sleep kits and cozy Valentine's gifts.",
           guides=ordered, section="guides",
-          jsonld=[{"@context": "https://schema.org", "@graph": [
-              crumbs([("Home", "/"), ("Guides", "/guides/")]),
-              {"@type": "CollectionPage", "name": "Guides", "url": site.abs("/guides/"), "isPartOf": {"@id": site.abs("/#website")}}]}])
+          jsonld=graph(crumbs([("Home", "/"), ("Guides", "/guides/")]), collection("Guides", "/guides/", ordered)))
     for c in site.categories.values():
         cvids = [site.videos[k] for k in c.get("videos", []) if k in site.videos]
-        write(c["url"], "category.html", max([g["updated"] for g in c["guides"]] or [build_day]),
-              title=f"{c['name']} guides | {cfg['name']}", description=c["intro"].strip()[:158],
+        cdesc = (c.get("meta_description") or c["intro"]).strip()
+        if len(cdesc) > 160:
+            err(f"category {c['slug']}: meta description is {len(cdesc)} chars (max 160, set meta_description)")
+        write(c["url"], "category.html", max([g["lastmod"] for g in c["guides"]] or [latest]),
+              title=page_title(c.get("seo_title") or f"{c['name']} Guides", cfg["name"]), description=cdesc,
               cat=c, cat_videos=cvids, section="guides",
               og_image=og_image(c.get("image", "train-wide")),
-              jsonld=[{"@context": "https://schema.org", "@graph": [
-                  crumbs([("Home", "/"), ("Guides", "/guides/"), (c["name"], c["url"])]),
-                  {"@type": "CollectionPage", "name": c["name"], "url": site.abs(c["url"]), "isPartOf": {"@id": site.abs("/#website")}}]}])
+              jsonld=graph(crumbs([("Home", "/"), ("Guides", "/guides/"), (c["name"], c["url"])]),
+                           collection(c["name"], c["url"], c["guides"])))
 
     # guide pages
     for g in ordered:
         pin_url = site.abs(f"/assets/pins/{g['slug']}.jpg")
-        graph = [
-            {"@type": "Article", "@id": site.abs(g["url"] + "#article"), "headline": g["title"][:110],
-             "description": g["description"], "image": [og_image(g["hero"])["url"], pin_url],
-             "datePublished": g["date"].isoformat(), "dateModified": g["updated"].isoformat(),
-             "author": {"@type": "Organization", "name": cfg["name"], "url": site.abs("/about/")},
-             "publisher": {"@id": site.abs("/#organization")}, "mainEntityOfPage": site.abs(g["url"]),
-             "articleSection": g["cat"]["name"], "keywords": ", ".join(g.get("keywords", [])),
-             "wordCount": g["words"], "inLanguage": cfg["language"]},
-            crumbs([("Home", "/"), ("Guides", "/guides/"), (g["cat"]["name"], g["cat"]["url"]), (g["short_title"], g["url"])]),
-        ]
+        hero = og_image(g["hero"])
+        article = {
+            "@type": "Article", "@id": site.abs(g["url"] + "#article"), "headline": g["title"][:110],
+            "description": g["description"],
+            "image": [{"@type": "ImageObject", "url": hero["url"], "width": hero["width"], "height": hero["height"]},
+                      {"@type": "ImageObject", "url": pin_url, "width": 1000, "height": 1500}],
+            "datePublished": iso_stamp(g["date"]), "dateModified": iso_stamp(g["updated"]),
+            "author": {"@type": "Organization", "name": cfg["name"], "url": site.abs("/about/")},
+            "publisher": {"@id": site.abs("/#organization")},
+            "mainEntityOfPage": {"@type": "WebPage", "@id": site.abs(g["url"])},
+            "isPartOf": {"@id": site.abs("/#website")},
+            "articleSection": g["cat"]["name"], "keywords": ", ".join(g.get("keywords", [])),
+            "wordCount": g["words"], "inLanguage": cfg["language"]}
+        nodes = [article,
+                 crumbs([("Home", "/"), ("Guides", "/guides/"), (g["cat"]["name"], g["cat"]["url"]), (g["short_title"], g["url"])])]
+        # FAQPage: Google stopped showing FAQ rich results (May 2026) but still reads the markup to
+        # understand the page, and Bing/AI answer engines use it. The Q&A is visible on the page.
         if g.get("faq"):
-            graph.append({"@type": "FAQPage", "mainEntity": [
+            nodes.append({"@type": "FAQPage", "@id": site.abs(g["url"] + "#faq"), "mainEntity": [
                 {"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in g["faq"]]})
-        vl = video_ld(g["video"])
-        if vl:
-            graph.append(vl)
-        suffix = f" | {cfg['name']}"
-        page_title = g.get("seo_title") or g["title"]
-        page_title = page_title + suffix if len(page_title + suffix) <= 66 else page_title
-        write(g["url"], "guide.html", g["updated"], title=page_title, og_title=g["title"],
+        nodes.append(video_ld(g["video"]))
+        # No Product / Review / AggregateRating markup on purpose: we have not tested the products,
+        # we show no prices or ratings, and Google forbids self-serving or unverified review markup.
+        write(g["url"], "guide.html", g["lastmod"], title=page_title(g.get("seo_title") or g["title"], cfg["name"]),
+              og_title=g["title"],
               description=g["description"], g=g, has_affiliate=True, section="guides", og_type="article",
-              og_image=og_image(g["hero"]), og_image_alt=g["hero_alt"], preload_image=None,
-              article_meta={"published": g["date"].isoformat(), "modified": g["updated"].isoformat(),
+              og_image=hero, og_image_alt=g["hero_alt"], preload_image=None,
+              article_meta={"published": iso_stamp(g["date"]), "modified": iso_stamp(g["updated"]),
                             "section": g["cat"]["name"], "tags": g.get("keywords", [])},
-              jsonld=[{"@context": "https://schema.org", "@graph": graph}])
+              jsonld=graph(*nodes))
 
     # watch
     wvids = list(site.videos.values())
     wvids.sort(key=lambda v: (not v["public"], v["publish"]))
     for v in wvids:
         v["in_guides"] = [g for g in ordered if g["video"] and g["video"]["key"] == v["key"]]
-    write("/watch/", "watch.html", build_day, title=f"Watch: 10-hour sleep ambiences | {cfg['name']}",
-          description="Every Hushful Nights scene in one place: crackling fireplace, rain on a night train, a snowy log cabin, a rainy night bus and a night flight above the clouds.",
+    write("/watch/", "watch.html", max(latest_video, latest),   # videos going public, or guide pairings changing
+          title=page_title("10-Hour Sleep Ambience Videos: Rain, Fire, Train", cfg["name"]),
+          description="Ten-hour sleep ambiences with no music or talking: a crackling fireplace, rain on a night "
+                      "train window, a snowy log cabin, a rainy night bus and a night flight.",
           watch_videos=wvids, section="watch", og_image=og_image("cabin-wide"),
-          jsonld=[{"@context": "https://schema.org", "@graph": [crumbs([("Home", "/"), ("Watch", "/watch/")])] +
-                   [x for x in (video_ld(v) for v in wvids) if x]}])
+          jsonld=graph(crumbs([("Home", "/"), ("Watch", "/watch/")]), *(video_ld(v) for v in wvids)))
 
     # static pages
     for p in sorted((CONTENT / "pages").glob("*.md")):
@@ -611,22 +659,27 @@ def build(as_of: dt.datetime) -> int:
         h = renderer.links(md_to_html(body), p.name)
         h = re.sub(r"<table>", '<div class="table-wrap"><table>', h).replace("</table>", "</table></div>")
         url = fm["url"]
-        write(url, "page.html", to_date(fm.get("updated", build_day)), title=f"{fm['title']} | {cfg['name']}",
+        if "updated" not in fm:
+            err(f"{p.name}: add an 'updated' date (sitemap lastmod must not follow the build day)")
+        write(url, "page.html", to_date(fm.get("updated", latest)), title=page_title(fm.get("seo_title") or fm["title"], cfg["name"]),
               description=fm["description"], page=fm, body=Markup(h), section=fm.get("section", ""),
-              jsonld=[{"@context": "https://schema.org", "@graph": [
-                  crumbs([("Home", "/"), (fm["title"], url)]),
-                  {"@type": fm.get("schema_type", "WebPage"), "name": fm["title"], "url": site.abs(url),
-                   "isPartOf": {"@id": site.abs("/#website")}, "about": {"@id": site.abs("/#organization")}}]}])
+              jsonld=graph(crumbs([("Home", "/"), (fm["title"], url)]),
+                           {"@type": fm.get("schema_type", "WebPage"), "@id": site.abs(url) + "#page", "name": fm["title"],
+                            "url": site.abs(url), "inLanguage": cfg["language"],
+                            "isPartOf": {"@id": site.abs("/#website")}, "about": {"@id": site.abs("/#organization")}}))
 
-    # 404 (not in sitemap)
+    # 404 (not in sitemap, no canonical: a canonical on an error page points nowhere useful)
     write("/404.html", "404.html", None, title=f"Page not found | {cfg['name']}",
           description="This page drifted off. Find your way back to the guides or the videos.",
-          guides=ordered[:3], robots="noindex, follow", canonical=site.abs("/404.html"))
+          guides=ordered[:3], robots="noindex, follow", canonical=None)
 
     # ---- feed, sitemap, robots, manifest, CNAME
     items = []
     for g in sorted(ordered, key=lambda g: (g["date"], g["slug"]), reverse=True):
         pub = dt.datetime.combine(g["date"], dt.time(9, 0), tzinfo=TRT)
+        pin_abs = site.abs(f"/assets/pins/{g['slug']}.jpg")
+        pin_file = DIST / "assets" / "pins" / f"{g['slug']}.jpg"
+        pin_len = pin_file.stat().st_size if pin_file.exists() else 0
         items.append(
             "<item>"
             f"<title>{html.escape(g['title'])}</title>"
@@ -635,10 +688,13 @@ def build(as_of: dt.datetime) -> int:
             f"<pubDate>{format_datetime(pub)}</pubDate>"
             f"<category>{html.escape(g['cat']['name'])}</category>"
             f"<description>{html.escape(g['description'])}</description>"
+            # the vertical pin image: lets Pinterest's "auto-publish from RSS" and feed readers show it
+            f'<enclosure url="{pin_abs}" length="{pin_len}" type="image/jpeg"/>'
+            f'<media:content url="{pin_abs}" medium="image" type="image/jpeg" width="1000" height="1500"/>'
             "</item>")
     feed = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
-        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>'
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/"><channel>'
         f"<title>{html.escape(cfg['name'])} guides</title><link>{site.abs('/')}</link>"
         f"<description>{html.escape(cfg['description'].strip())}</description>"
         f"<language>{cfg['language'].lower()}</language>"
@@ -674,6 +730,14 @@ def build(as_of: dt.datetime) -> int:
         f'<g transform="translate(3.2 4.2) scale(.8)"><path fill="#f2b766" d="{icons.crescent_path()}"/>'
         '<circle cx="26.2" cy="5.6" r="1.6" fill="#f7d9a4"/></g></svg>\n', encoding="utf-8")
     (DIST / "CNAME").write_text(cfg["domain"] + "\n", encoding="utf-8")
+    # IndexNow (Bing, Yandex, Seznam, Naver, Yep): the key file must sit at the site root.
+    # tools/indexnow.py pings changed URLs after each deploy (see .github/workflows/pages.yml).
+    key = str(cfg.get("indexnow_key") or "")
+    if key:
+        if not re.fullmatch(r"[A-Za-z0-9-]{8,128}", key):
+            err("site.yaml indexnow_key: 8-128 characters, a-z A-Z 0-9 and '-' only")
+        else:
+            (DIST / f"{key}.txt").write_text(key, encoding="utf-8")
     (DIST / ".nojekyll").write_text("", encoding="utf-8")
 
     # ---- report

@@ -1,9 +1,9 @@
 ---
-title: "White Noise Machines vs Sound Videos: Which Fits Your Bedroom?"
+title: "White Noise Machine vs Fan, App or Sound Video: Which Fits Your Bedroom?"
 short_title: White Noise Machine or Sound Video?
-seo_title: White Noise Machine vs Sleep Sound Videos
+seo_title: "White Noise Machine vs Fan, App or Sound Video"
 slug: white-noise-machine-vs-sound-videos
-description: "A fair comparison of fan-based white noise machines and sleep sound videos: screens, ads, variety, timers and a simple hybrid setup that takes from both."
+description: "White noise machine vs a fan, a phone app or a sleep sound video: screens, ads, breeze, variety and timers compared, plus a simple hybrid setup."
 dek: We make sound videos, and we still think a plain fan machine is the right answer for some bedrooms. Here is how to tell which kind of room yours is.
 category: sleep-atmosphere
 also_in: []
@@ -74,11 +74,11 @@ pins:
   title: "White Noise for the Bedroom: Machine or~Video?"
   subtitle: Screens, ads, timers and a hybrid setup
 keywords:
-- white noise machine vs sound video
-- fan white noise machine
-- sleep sound videos
-- white noise for the bedroom
-- sleep sounds on TV
+- "white noise machine vs app"
+- "white noise machine vs fan"
+- "sleep sound videos"
+- "is a white noise machine worth it"
+- "sleep sounds on TV"
 faq:
 - q: Is a white noise machine better than a sleep sound video?
   a: Neither is better for everyone. A fan-based machine suits a dark bedroom where you want one consistent sound with no screen, no ads and no Wi-Fi. A video suits people who like variety, enjoy a picture during the wind-down or already have a TV or phone in the room.
@@ -90,6 +90,8 @@ faq:
   a: Often, yes. Some TVs can switch the picture off while the sound keeps playing, usually somewhere in the power or energy-saving settings. On a phone or tablet you can lower the brightness and turn the screen away from the bed.
 - q: Where should I put a white noise machine or speaker?
   a: Across the room, often between the bed and the door, so the sound sits between you and the noise you want to cover. Keep it away from the pillow side of the nightstand, and turn it up only until outside noise starts to blur.
+- q: "Can a regular fan replace a white noise machine?"
+  a: "Yes, if you like the sound and the room is warm enough for the breeze. An open fan moves air across the room, which suits summer better than a cold winter night. A fan-based sound machine keeps the whoosh in a small housing made for the nightstand, with tone and volume you can adjust."
 related:
 - rain-fire-or-train-sleep-sounds
 - night-train-nap-kit
@@ -130,6 +132,12 @@ A video brings a few drawbacks a fan never has, and they are worth knowing befor
 - **Autoplay.** When a video ends, the app may start another one. Turn autoplay off if you want the night to end quietly.
 
 Each is easy to manage alone; together, they are why a fan machine still earns its place.
+
+## What about a regular fan or a phone app?
+
+An ordinary box or desk fan makes a similar broad whoosh, and if you already own one it costs nothing to try. The difference is the breeze: an open fan moves air across the room, which is welcome in summer and less so on a cold winter night. A fan-based machine keeps the sound and leaves out the draft.
+
+Sleep-sound apps sit on the video side of the table: the same variety and the same catches (notifications, battery, sometimes an ad or a subscription prompt), just without the picture. Recent iPhones also have a built-in option called Background Sounds, in the accessibility settings, with rain, ocean and balanced noise.
 
 :::pull
 The right sound source is the one you never have to think about once the light is off.

@@ -49,6 +49,60 @@ POLICY_ALLOWED = ("star", "rating", "review", "best", "price", "tested")
 
 errors: list[str] = []
 warnings: list[str] = []
+indexable: dict[str, tuple[str, str]] = {}      # url -> (title, description) of every indexable page
+ISO_STAMP = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?([+-]\d{2}:\d{2}|Z)$")
+
+
+def walk(node):
+    if isinstance(node, dict):
+        yield node
+        for v in node.values():
+            yield from walk(v)
+    elif isinstance(node, list):
+        for v in node:
+            yield from walk(v)
+
+
+def check_jsonld(where: str, data, page) -> None:
+    """Semantic checks on top of 'is it JSON': schema.org context, @id references that resolve
+    on the same page, the Article fields Google asks for, no review/rating markup."""
+    if data.get("@context") != "https://schema.org":
+        errors.append(f"{where}: JSON-LD @context should be https://schema.org")
+    nodes = list(walk(data))
+    defined = {n["@id"] for n in nodes if "@id" in n and "@type" in n}
+    for n in nodes:
+        if set(n) == {"@id"} and n["@id"] not in defined:
+            errors.append(f"{where}: JSON-LD reference {n['@id']} is not defined on this page")
+    types = {}
+    for n in nodes:
+        t = n.get("@type")
+        for t in (t if isinstance(t, list) else [t]):
+            if t:
+                types.setdefault(t, []).append(n)
+    for bad in ("Review", "AggregateRating", "Product", "Offer"):
+        if bad in types:
+            errors.append(f"{where}: JSON-LD {bad} markup is not allowed (no tested reviews, prices or ratings)")
+    for a in types.get("Article", []) + types.get("BlogPosting", []):
+        for k in ("headline", "image", "datePublished", "dateModified", "author", "publisher"):
+            if not a.get(k):
+                errors.append(f"{where}: Article is missing {k}")
+        if len(a.get("headline", "")) > 110:
+            errors.append(f"{where}: Article headline over 110 chars")
+        for k in ("datePublished", "dateModified"):
+            if a.get(k) and not ISO_STAMP.match(a[k]):
+                errors.append(f"{where}: Article {k} {a[k]!r} needs a time and time zone")
+        if page.metas.get("og:type") != "article":
+            errors.append(f"{where}: Article markup but og:type is not article")
+    for v in types.get("VideoObject", []):
+        for k in ("name", "description", "thumbnailUrl", "uploadDate"):
+            if not v.get(k):
+                errors.append(f"{where}: VideoObject is missing {k}")
+    for b in types.get("BreadcrumbList", []):
+        pos = [x.get("position") for x in b.get("itemListElement", [])]
+        if pos != list(range(1, len(pos) + 1)):
+            errors.append(f"{where}: BreadcrumbList positions {pos}")
+    if page.metas.get("og:type") == "article" and "Article" not in types:
+        errors.append(f"{where}: og:type article but no Article markup")
 
 
 class Page(HTMLParser):
@@ -74,6 +128,7 @@ class Page(HTMLParser):
         self.pos_first_paid = None
         self.counter = 0
         self.unbalanced: list[str] = []
+        self.canonical: str | None = None
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
@@ -93,6 +148,8 @@ class Page(HTMLParser):
             k = a.get("name") or a.get("property")
             if k:
                 self.metas[k] = a.get("content", "")
+        if tag == "link" and a.get("rel") == "canonical":
+            self.canonical = a.get("href", "")
         if tag == "a":
             self.cur_a = {"href": a.get("href", ""), "rel": a.get("rel", ""), "target": a.get("target", ""),
                           "text": "", "pos": self.counter}
@@ -206,9 +263,19 @@ def main() -> int:
         d = p.metas.get("description", "")
         if not 50 <= len(d) <= 165:
             warnings.append(f"{where}: meta description {len(d)} chars")
-        for k in ("og:title", "og:image", "og:url", "twitter:card"):
+        noindex = "noindex" in p.metas.get("robots", "")
+        for k in ("og:title", "og:image", "twitter:card") + (() if noindex else ("og:url",)):
             if k not in p.metas:
                 errors.append(f"{where}: missing meta {k}")
+        page_url = CFG["base_url"] + "/" + (rel[:-len("index.html")] if rel.endswith("index.html") else rel)
+        if not noindex:
+            if p.canonical != page_url:
+                errors.append(f"{where}: canonical {p.canonical!r} is not the page's own URL {page_url}")
+            if p.metas.get("og:url") != page_url:
+                errors.append(f"{where}: og:url {p.metas.get('og:url')!r} != {page_url}")
+            indexable[page_url] = (p.title.strip(), p.metas.get("description", "").strip())
+        if not noindex and len(p.title) > 60:
+            warnings.append(f"{where}: <title> is {len(p.title)} chars (Google cuts at ~60)")
         og = p.metas.get("og:image", "")
         if og.startswith(CFG["base_url"]):
             t = DIST / og[len(CFG["base_url"]):].lstrip("/")
@@ -216,9 +283,11 @@ def main() -> int:
                 errors.append(f"{where}: og:image file missing {og}")
         for i, blob in enumerate(p.jsonld):
             try:
-                json.loads(blob)
+                data = json.loads(blob)
             except Exception as e:  # noqa: BLE001
                 errors.append(f"{where}: JSON-LD #{i} invalid: {e}")
+                continue
+            check_jsonld(where, data, p)
         # ---- footer disclosure
         visible = " ".join(" ".join(p.text).split())
         if CFG["disclosure_short"].strip() not in visible:
@@ -284,8 +353,32 @@ def main() -> int:
             if not t or not t.exists():
                 errors.append(f"sitemap: {loc} has no file")
         print(f"sitemap: {len(locs)} URLs")
+        for e in sm.getroot().findall("s:url", ns):
+            lm = e.find("s:lastmod", ns)
+            if lm is None or not re.match(r"^\d{4}-\d{2}-\d{2}$", lm.text or ""):
+                errors.append(f"sitemap: {e.find('s:loc', ns).text} has no valid <lastmod>")
+        for url in indexable:
+            if url not in locs:
+                errors.append(f"sitemap: indexable page {url} is missing")
+        for loc in locs:
+            if loc not in indexable:
+                errors.append(f"sitemap: {loc} is not an indexable page (noindex or not built)")
     except ET.ParseError as e:
         errors.append(f"sitemap.xml invalid XML: {e}")
+    for i, label in ((0, "title"), (1, "meta description")):
+        seen: dict[str, str] = {}
+        for url, vals in indexable.items():
+            if vals[i] in seen:
+                errors.append(f"duplicate {label} on {url} and {seen[vals[i]]}: {vals[i]!r}")
+            seen.setdefault(vals[i], url)
+    key = str(CFG.get("indexnow_key") or "")
+    if key and (not (DIST / f"{key}.txt").exists() or (DIST / f"{key}.txt").read_text().strip() != key):
+        errors.append("IndexNow key file missing or wrong in dist/")
+    robots = (DIST / "robots.txt").read_text(encoding="utf-8") if (DIST / "robots.txt").exists() else ""
+    if f"Sitemap: {CFG['base_url']}/sitemap.xml" not in robots:
+        errors.append("robots.txt does not point to the sitemap")
+    if re.search(r"(?im)^disallow:\s*/\s*$", robots):
+        errors.append("robots.txt blocks the whole site")
     try:
         feed = ET.parse(DIST / "feed.xml")
         print(f"feed: {len(feed.getroot().findall('channel/item'))} items")

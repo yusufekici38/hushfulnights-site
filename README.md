@@ -128,6 +128,14 @@ related: [slug1, slug2, slug3]
 - Ürün bilgisi (`facts`) yalnız üreticinin kendi sayfasında doğrulanabilen şeyler; doğrulanamayan sayı yazılmaz (ör. MZOO ve MUSICOZY'nin resmi sitesi yok, onlarda yalnız ürün adından çıkan genel tarifler var).
 - `check.py` bu kelimelerin çoğunu otomatik yakalar ama bağlamı siz de okuyun.
 
+## SEO ve arama motorları
+
+- `<title>`: rehberde `seo_title` (yoksa `title`). Marka (" | Hushful Nights") yalnız toplam ≤ 60 karakterse eklenir. Kategori sayfaları için `site.yaml > categories > seo_title / meta_description`, ana sayfa için `home_title`.
+- Sitemap `<lastmod>` build gününe değil içeriğe bağlı: rehberde `updated` (ya da rehberin videosunun yayına girdiği gün), sayfalarda front matter `updated` (zorunlu). `updated`'ı yalnız gerçek içerik değişikliğinde ileri alın.
+- JSON-LD: her sayfada Organization + WebSite; rehberlerde Article (saatli tarih), BreadcrumbList, FAQPage, varsa VideoObject. Product/Review/Rating işaretlemesi bilerek yok ve `check.py` eklenirse hata verir.
+- IndexNow (Bing, Yandex vb.): anahtar `site.yaml > indexnow_key`, build bunu `/<anahtar>.txt` olarak yayınlar. GitHub Actions her deploy'dan sonra sitemap'te `lastmod`'u değişen URL'leri `tools/indexnow.py` ile bildirir. Hepsini bir kez göndermek için: Actions > "Build and deploy site" > Run workflow > "indexnow_all" işaretli. Google IndexNow kullanmaz; Google için Search Console'a sitemap gönderin.
+- `check.py` ayrıca şunları denetler: self-canonical, og:url, yinelenen title/description, sitemap ↔ indekslenebilir sayfa eşleşmesi, JSON-LD `@id` referansları, Article alanları, robots.txt ve IndexNow anahtar dosyası. Kök dizindeki `google<kod>.html` doğrulama dosyaları sayfa sayılmaz.
+
 ## Ürün ekleme
 
 `data/products.yaml` içine yeni bir anahtar ekleyin: `asin`, `name`, `type`, `icon` (mask, earplugs, fan, sunrise, blanket, throw, saltlamp, diffuser, necklight, candles, sleepphones, book, popcorn, cards, journal) ve `facts` (kimlik: metin; üreticinin sayfasında doğrulanmış, "the maker lists…" diliyle). Kart metinleri (`pick`, `why`, `good_for`, `consider`) ürünün geçtiği her rehberde ayrı yazılır. Kitaplar için `format: Paperback/Hardcover`. Yeni ikon gerekirse `tools/icons.py` içindeki `ART` sözlüğüne 64×64 çizgi çizimi ekleyin.

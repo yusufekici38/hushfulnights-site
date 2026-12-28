@@ -1,9 +1,9 @@
 ---
-title: Rain, Fire or Train? Choosing a Sleep Sound for Your Night
+title: "Rain, Fire or Train? How to Choose a Sound to Fall Asleep To"
 short_title: Rain, Fire or Train?
-seo_title: "Rain, Fire or Train Sounds for Sleep: How to Choose"
+seo_title: "Rain, Fire or Train? Sounds to Fall Asleep To, Compared"
 slug: rain-fire-or-train-sleep-sounds
-description: How rain, fire, train, wind, bus and airplane sounds differ, and how to pick one for street noise, a snoring partner, a quiet house, a nap or a late chapter.
+description: "Sounds to fall asleep to, compared: how rain, fire, train, wind, bus and airplane sounds behave, where white, pink and brown noise fit, and which to pick."
 dek: Every steady sound has its own texture. Once you know how each one behaves in a room, choosing one for the noise you want to cover gets much easier.
 category: sleep-atmosphere
 also_in:
@@ -74,11 +74,11 @@ pins:
   title: Fire Sounds or Rain Sounds for~Sleep?
   subtitle: 6 steady sounds, compared plainly
 keywords:
-- sleep sounds
-- rain sounds for sleeping
-- fireplace sounds for sleep
-- train sounds for sleep
-- how to choose a sleep sound
+- "sounds to fall asleep to"
+- "rain sounds vs white noise"
+- "fireplace sounds for sleep"
+- "train sounds for sleep"
+- "white vs pink vs brown noise"
 faq:
 - q: Which sleep sound covers traffic noise well?
   a: Broad, even sounds such as steady rain or an airplane cabin tend to blend with traffic more smoothly than sounds with a strong rhythm. Passing trucks and buses are low-pitched, so a sound with a deep low layer, like a night bus or a flight, can sit over them. Try each one for a few nights at the same low volume and keep the one you stop noticing.
@@ -90,6 +90,10 @@ faq:
   a: Sleep headphones built into a soft mask or headband let you hear your sound at a low level while the room stays quiet. Another option is a small speaker on your side of the room at a low volume, with your partner wearing foam earplugs if they prefer silence.
 - q: Do Hushful Nights videos have music or ads in the middle?
   a: No. Each video is an original 3D scene with synthesized sound, and there is no music, no talking and no mid-roll ads. YouTube may still show an ad before a video starts, so it helps to press play a few minutes before you get into bed.
+- q: "Is rain or white noise better to fall asleep to?"
+  a: "Neither is better in general; it depends on your ears and on the noise you want to cover. White noise is an even, bright hiss that never changes. Rain is softer at the top and fuller at the bottom, with a little natural variation. If white noise sounds harsh to you, try rain or the airplane cabin; if the patter of rain keeps catching your attention, an even hiss may suit you better."
+- q: "What is the difference between white, pink and brown noise?"
+  a: "They are all steady noises with a different balance from low to high. White noise is spread evenly and sounds like a bright hiss. Pink noise carries more weight in the low end and sounds like steady rain. Brown noise is deeper again, closer to a low rumble or distant surf."
 related:
 - white-noise-machine-vs-sound-videos
 - night-train-nap-kit
@@ -128,6 +132,10 @@ A night bus is a low engine hum and wet tires hissing on the road, with rain on 
 ### Airplane cabin
 
 An airplane cabin is the most uniform: a deep, steady, unchanging rush of air, a low engine hum and the soft hiss of cabin air. Almost nothing happens in it, which is exactly why people choose it. It sits closest to plain white noise while still giving you a scene to watch during the wind-down.
+
+### Where white, pink and brown noise fit
+
+Noise colors describe the same idea with a label. White noise spreads its energy evenly from low to high, so it sounds like a bright, airy hiss, the static of an untuned radio. Pink noise tips the balance toward the low end and sounds softer, closer to steady rain or a waterfall. Brown noise goes lower still, a deep rumble like strong wind or distant surf. On that scale, steady rain sits near pink, while the airplane cabin and the night bus lean toward brown.
 
 :::pull
 The right sound is the one you stop hearing a few minutes after you lie down.
@@ -181,7 +189,7 @@ Before lights out, a sound with gentle movement keeps the room from feeling too 
 - **Dim or switch off the screen.** Once the lights are out, a glowing screen lights the room. Some TVs can turn the picture off while the sound keeps playing; otherwise lower the brightness or turn the screen away from the bed.
 - **Put the speaker away from your head.** Across the room or at the foot of the bed, the sound spreads evenly and feels like weather outside.
 - **Pick the length on purpose.** Ten-hour versions run all night. One-hour POV versions fade to silence at the end, for naps and for anyone who likes quiet once they are settled.
-- **Download only where the app allows it.** For a trip, use the app's own offline option if it has one; otherwise check your signal and battery before relying on a stream.
+- **Download only where the app allows it.** For a trip, use the app's own offline option if it has one; otherwise check your signal and battery before relying on a stream. Our [night train, bus and plane sleep kit](guide:night-train-nap-kit) covers the rest of the bag.
 
 :::tip
 Press play a few minutes before you get into bed. Our videos have no mid-roll ads, but YouTube may show one before a video begins, and this way it is over before you lie down.

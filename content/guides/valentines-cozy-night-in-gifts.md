@@ -1,9 +1,9 @@
 ---
-title: "12 Cozy Valentine's Gifts for a Night In"
-short_title: "12 Cozy Valentine's Gifts for a Night In"
-seo_title: "12 Cozy Valentine's Gifts for a Night In (+ Date Night Box)"
+title: "12 Cozy Valentine's Day Gifts for a Night In"
+short_title: "12 Cozy Valentine's Day Gifts for a Night In"
+seo_title: "Cozy Valentine's Day Gifts for a Night In (12 Ideas)"
 slug: valentines-cozy-night-in-gifts
-description: "Twelve cozy Valentine's gifts for someone who would rather stay in, sorted by who they are, plus a date-night-in box you can put together in ten minutes."
+description: "Cozy Valentine's Day gifts for someone who would rather stay in: 12 ideas sorted by who they are, plus a date-night-in box you can pack in ten minutes."
 dek: Twelve cozy gifts for the person who would rather stay in, sorted by who they are, plus a night-in box you can put together in ten minutes.
 category: gifts
 also_in:
@@ -207,11 +207,11 @@ pins:
   title: "12 Cozy Gifts for the One Who'd Rather Stay~In"
   subtitle: "Valentine's ideas for a slow night at home"
 keywords:
-- "cozy valentine's gifts"
-- "valentine's night in ideas"
-- date night in box
-- "valentine's gifts for couples"
-- gifts for someone who is always cold
+- "cozy valentine's day gifts"
+- "valentine's day night in ideas"
+- "at home valentine's day gifts"
+- "date night in a box ideas"
+- "valentine's gifts for a homebody"
 faq:
 - q: "What is a good Valentine's gift for someone who loves staying in?"
   a: Something that makes their usual evening better rather than something to go out for. A soft throw, a reading light, a bowl of fresh popcorn or a book to read aloud all become part of the night itself. Pair it with a plan for the evening and the gift feels personal.
@@ -219,8 +219,12 @@ faq:
   a: It can be, for someone who already loves a heavy duvet. The weight should suit the person, and weighted blankets feel warm and heavy by design, so if you are not sure, a light fleece throw is the safer choice. This maker recommends weighted blankets only for ages 3 and up.
 - q: "When should I order Valentine's gifts?"
   a: Earlier than usual. Weekend delivery varies by area, so check the delivery date Amazon shows for your address before you order, and aim for the gift to arrive a few days ahead.
-- q: What goes in a night-in box?
+- q: What do you put in a date night box?
   a: Two or three small things that belong to the same evening, such as tea lights, a book of poems and something warm to drink. Add a handwritten plan for the night. The plan is what turns a few objects into an evening.
+- q: "What is a cozy Valentine's gift for him?"
+  a: "The same rule as for anyone who loves staying in: something that fits how he already spends his evenings. A fleece throw for the sofa, a neck book light for a reader, the popcorn popper for a movie fan or What If? for a curious mind all suit. Add a written plan for the night to make it personal."
+- q: "Valentine's Day 2027 is also Super Bowl Sunday. How do we plan a night in around it?"
+  a: "Make the game part of the evening instead of competing with it: popcorn and a throw on the sofa while it is on, then tea lights, poems or the question cards once it ends. If only one of you is watching, start the date-night box earlier in the day or move it to Saturday, February 13."
 related:
 - cozy-fireplace-night-in
 - bedtime-books-that-spark-wonder
@@ -293,6 +297,8 @@ Add one idea from above and something to eat or drink, then write the plan on a 
 - **8:00 pm.** Tea lights on, fire on the screen, popcorn or poems.
 - **Later.** Wherever the evening goes.
 
+Valentine's Day 2027 is also Super Bowl Sunday. If one of you will be watching, build the plan around the game rather than against it: popcorn and the throw on the sofa while it is on, tea lights and poems once it ends.
+
 Earlier in the day, charge the book light and put fresh batteries in the tea lights. After dark, switch off the overhead lights and play a fire on the TV with the brightness well down. Our [cozy fireplace night in](guide:cozy-fireplace-night-in) guide covers the settings.
 
 [[video]]
@@ -300,3 +306,13 @@ Earlier in the day, charge the book light and put fresh batteries in the tea lig
 :::pull
 The right gift for a night in is already in use before the evening is over.
 :::
+
+## How to choose a cozy gift they will actually use
+
+Three questions narrow it down quickly:
+
+1. **Where do they spend their evenings?** On the sofa, start with the throw or the popcorn popper. In bed with a book, start with the book light. Often away from home, the sleep mask.
+2. **Do they run cold?** Then warmth comes first: the fleece throw is the safe choice, and the weighted blanket only if they already love a heavy duvet.
+3. **Talkers or readers?** Talkers get the question cards or the three-year journal. Readers get a book close to what they already enjoy, with a note on the first page.
+
+For him or for her, the same rule holds: a gift that fits how someone already spends their evenings gets used, and one that asks them to start a new habit often waits in a drawer. Wrap it with a written plan for the night and the gift becomes the evening.

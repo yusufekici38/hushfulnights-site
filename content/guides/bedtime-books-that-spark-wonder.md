@@ -130,11 +130,11 @@ pins:
   title: "Books for Curious Minds: 7 Bedtime~Picks"
   subtitle: Matched to the kind of reader you are
 keywords:
-- nonfiction books to read before bed
-- bedtime reading for adults
-- popular science books for bedtime
-- books that spark curiosity
-- gifts for curious readers
+- "nonfiction books to read before bed"
+- "books to read before bed for adults"
+- "books like What If"
+- "popular science books for beginners"
+- "gifts for curious readers"
 faq:
 - q: Why read nonfiction at bedtime instead of a novel?
   a: A gripping novel is built to make you turn the page, which is wonderful on a Sunday afternoon and less so late at night. Curiosity-led nonfiction tends to come in short, self-contained chapters that end on an idea rather than a cliffhanger, so it is easier to close the book when you choose to.
@@ -144,6 +144,8 @@ faq:
   a: The Disappearing Spoon and A Short History of Nearly Everything both lead with people and stories rather than formulas. The first suits readers who did not enjoy school chemistry, and Bill Bryson writes as a curious outsider asking experts to explain what they know.
 - q: How do I read in bed without disturbing a partner?
   a: Switch off the main light and use a small, warm light aimed only at your page, such as a neck book light or a bedside lamp with a shade turned away from the other pillow. Paperbacks and small hardcovers are also easier to hold lying down than large-format books.
+- q: "Is it better to read fiction or nonfiction before bed?"
+  a: "Either can work; it comes down to how easily you can stop. This list leans nonfiction because short, self-contained chapters give you natural stopping points, with no cliffhanger pulling you into one more chapter. If a novel keeps you up past your bedtime, save it for the weekend and keep a curious nonfiction book by the bed."
 related:
 - rainy-night-reading-nook
 - valentines-cozy-night-in-gifts

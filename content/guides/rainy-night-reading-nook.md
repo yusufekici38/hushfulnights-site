@@ -1,9 +1,9 @@
 ---
 title: How to Build a Cozy Reading Nook in Any Corner
 short_title: How to Build a Cozy Reading Nook in Any Corner
-seo_title: Cozy Reading Nook Ideas for Small Spaces (7 Steps)
+seo_title: "How to Create a Cozy Reading Nook (Even in a Small Space)"
 slug: rainy-night-reading-nook
-description: "Cozy reading nook ideas for small spaces: turn a window corner, the end of a bed or a closet into a reading corner in seven steps, with light, a throw and books."
+description: "How to create a cozy reading nook in any corner, even a small space: pick the spot, build the seat, layer the light, add a throw and stack a few long books."
 dek: You do not need a spare room or a window seat. You need one good corner, two kinds of light, a soft throw and a book long enough for the rain.
 category: bedtime-reading
 also_in:
@@ -113,11 +113,11 @@ pins:
   title: 7 Steps to a Rainy-Night Reading~Nook
   subtitle: For a corner, a closet or the end of a bed
 keywords:
-- reading nook ideas
-- small reading nook
-- cozy reading corner
-- reading nook ideas for small spaces
-- rainy night reading
+- "how to create a reading nook"
+- "reading nook ideas for small spaces"
+- "cozy reading corner"
+- "reading nook lighting"
+- "bedroom reading nook"
 faq:
 - q: How much space do I need for a reading nook?
   a: Less than most people expect. If a seat, a place for a cup and a light fit, you have a nook, whether that is a window corner, the end of a bed or an emptied closet. A solid wall or backrest behind you matters more than floor space.
@@ -129,6 +129,8 @@ faq:
   a: It makes a lovely glow layer if you place it sensibly. Set it on a stable surface where pets cannot reach it, since they may try to lick the salt, and switch it off when you leave the room. In humid rooms salt can attract moisture, so wipe it dry if it looks damp.
 - q: What should I read on a rainy night?
   a: Something long and absorbing that you can return to over several evenings, such as a big narrative history or a story-driven science book. Keep a shorter book in the stack too, for nights when you only have half an hour.
+- q: "What do you need for a reading nook?"
+  a: "Less than you might think: a seat that supports your back, a low warm light for the corner, a focused light for the page, a throw and a small surface for a cup. A rug, a curtain or a shelf can come later, once you know how you use the spot."
 related:
 - bedtime-books-that-spark-wonder
 - soft-light-after-dark
@@ -209,7 +211,7 @@ For a history lover, Cleopatra: A Life by Stacy Schiff separates the real queen 
 
 [[product cleopatra]]
 
-For nights when you only have half an hour, our list of [nonfiction books to read before bed](guide:bedtime-books-that-spark-wonder) has shorter chapters.
+For nights when you only have half an hour, our list of [nonfiction books to read before bed](guide:bedtime-books-that-spark-wonder) has shorter chapters. Setting up a nook for someone else? A book light and one long book also make a good [cozy Valentine's Day gift for a night in](guide:valentines-cozy-night-in-gifts).
 
 ## Step 7: Open it with a small ritual
 

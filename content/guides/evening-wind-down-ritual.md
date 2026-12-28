@@ -113,11 +113,11 @@ pins:
   title: Wind Down in 60~Minutes
   subtitle: A cozy evening ritual, step by step
 keywords:
-- cozy evening routine
-- evening wind-down routine
-- bedtime routine for adults
-- how to wind down before bed
-- relaxing night routine
+- "cozy evening routine"
+- "cozy night routine"
+- "evening wind-down routine"
+- "winter evening routine"
+- "night routine ideas for adults"
 faq:
 - q: Do I need a full hour to wind down?
   a: No. The hour is a frame, not a rule. If you only have twenty minutes, keep the order and shorten each stage, or choose the two you enjoy most, which for many people are lowering the lights and putting the phone away.
@@ -129,6 +129,8 @@ faq:
   a: You set it up as one of the last steps of the evening. A wake-up light like the Philips HF3520 brightens gradually before your alarm time, and its sunset mode fades the lamp down slowly at bedtime, so the same object closes the evening and opens the morning.
 - q: What if I share a room or work late shifts?
   a: "In a shared room, keep the later part quiet and low: a book light instead of a lamp, sound through headphones or not at all, and a mask ready for whoever goes to bed second. On late shifts, run the same stages in the same order whenever your night begins, even if that is mid-morning."
+- q: "What can I do instead of scrolling at night?"
+  a: "Give your hands something slow: a few pages of a paper book, a warm drink you sit down with, a jigsaw or a sketchbook on the table, or tidying one small surface. It helps to decide where the phone spends the evening before you start, so picking it up takes a deliberate trip."
 related:
 - soft-light-after-dark
 - rain-fire-or-train-sleep-sounds
@@ -182,7 +184,7 @@ If someone is already asleep beside you, a neck book light keeps the light on th
 
 [[product booklight]]
 
-This is also the moment for a sound, if you like one. A steady fire belongs with a book and a low lamp: a soft roar, gentle crackles and now and then a quiet pop. Press play now, so anything YouTube shows before the video is over by the time you settle, set the sleep timer, and turn the screen down or away from the bed. If fire is not quite your sound, our guide to [choosing between rain, fire and train](guide:rain-fire-or-train-sleep-sounds) compares the options.
+This is also the moment for a sound, if you like one. A steady fire belongs with a book and a low lamp: a soft roar, gentle crackles and now and then a quiet pop. Press play now, so anything YouTube shows before the video is over by the time you settle, set the sleep timer, and turn the screen down or away from the bed. If fire is not quite your sound, our guide to [choosing between rain, fire and train](guide:rain-fire-or-train-sleep-sounds) compares the options, and if you would rather have no screen in the bedroom at all, see [white noise machines vs sound videos](guide:white-noise-machine-vs-sound-videos).
 
 [[video]]
 

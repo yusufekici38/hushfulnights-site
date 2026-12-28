@@ -1,9 +1,9 @@
 ---
 title: "A Snowed-In Cabin Night at Home: Cozy Winter Checklist"
 short_title: A Snowed-In Cabin Night at Home
-seo_title: "How to Make Your Home Cozy in Winter: Cabin Checklist"
+seo_title: "How to Make Your Home Feel Like a Cozy Winter Cabin"
 slug: snowy-cabin-night-at-home
-description: "How to make your home cozy in winter: stop drafts, light low, layer blankets, add storm sounds and wake to a sunrise light, with a checklist to screenshot."
+description: "How to make your home feel like a snowed-in cabin on a winter night: stop drafts, light low, layer blankets, add storm sounds and wake to a sunrise light."
 dek: "You can't order a blizzard, but you can make your home feel like the warm side of one. Here is the evening in order, with a checklist at the end."
 category: cozy-home
 also_in:
@@ -103,11 +103,11 @@ pins:
   title: Cozy Winter Night~Checklist
   subtitle: Drafts, low light, layers and storm sounds
 keywords:
-- how to make your home cozy in winter
-- cozy winter night at home
-- winter comfort checklist
-- how to stop window drafts
-- snowstorm sounds for sleep
+- "how to make your house feel like a cabin"
+- "snowed in at home ideas"
+- "cozy winter night at home"
+- "how to stop window drafts"
+- "cozy snow day at home"
 faq:
 - q: How do I stop a draft without replacing windows?
   a: "Start with the simple fixes: a draft stopper along the bottom of the door, heavy or lined curtains closed as soon as it gets dark, and a rug over bare floorboards. To find the leak, hold the back of your hand near the edges of windows and doors on a windy evening and feel for moving air."
@@ -117,6 +117,8 @@ faq:
   a: Not always. Several common essential oils are unsafe for cats and dogs, and some are not suitable around small children, so check the safety guidance for each oil and ask your vet if you have pets. You can also skip scent entirely.
 - q: What does a sunrise alarm light do?
   a: It brightens a lamp gradually before your alarm time, so the room is already glowing when the sound starts. On winter mornings when it is still dark outside, that makes waking feel less like getting up in the middle of the night. The one in this guide also has a sunset mode that dims the light slowly at bedtime.
+- q: "How do I stop a window draft when I am renting?"
+  a: "Stick to fixes that come away cleanly: a fabric draft stopper along the sill or the door, heavier curtains on a tension rod and removable weatherstripping. Check your lease or ask your landlord before you put anything adhesive on the frames, and close the curtains as soon as it gets dark."
 related:
 - cozy-fireplace-night-in
 - soft-light-after-dark
@@ -132,7 +134,7 @@ In our snowy cabin video, snow pours past the window and the wind pushes at the 
 
 A real log cabin feels warm partly because its walls are thick. Most homes leak a little heat, and the first job of the evening is finding where.
 
-**Drafts.** On a windy afternoon, hold the back of your hand near the edges of windows, along the bottom of the front door and around the mail slot, and feel for moving air. A fabric draft stopper, often called a door snake, laid along the bottom of a door stops the most common leak in seconds. A rolled towel does the same job for tonight.
+**Drafts.** On a windy afternoon, hold the back of your hand near the edges of windows, along the bottom of the front door and around the mail slot, and feel for moving air. A fabric draft stopper, often called a door snake, laid along the bottom of a door stops the most common leak in seconds. A rolled towel does the same job for tonight. Renting? Stick to removable fixes like these, and ask before you put anything adhesive on the window frames.
 
 **Curtains.** Close them as soon as the light goes, not when you go to bed. Heavy or lined curtains hold a layer of still air against the cold glass. A rug over bare floorboards makes a surprising difference to how warm a room feels underfoot.
 
@@ -168,7 +170,7 @@ The storm is half the comfort, as long as it stays on the other side of the glas
 
 ## The sound of a storm you don't have to go out in
 
-Much of the cabin feeling is sound: wind that is muffled rather than sharp, fine snow brushing the glass, a fire crackling somewhere close. Our ten-hour cabin video layers all three, and it plays just as well on a dimmed TV as it does as audio alone.
+Much of the cabin feeling is sound: wind that is muffled rather than sharp, fine snow brushing the glass, a fire crackling somewhere close. Our ten-hour cabin video layers all three, and it plays just as well on a dimmed TV as it does as audio alone. If you would rather keep screens out of the bedroom altogether, our comparison of [white noise machines and sound videos](guide:white-noise-machine-vs-sound-videos) covers the screen-free options.
 
 Where the sound comes from changes how it feels. A small speaker placed near the window, behind the curtain, makes the storm seem to come from outside, while the TV across the room carries the fire. Keep the volume low, since real wind through thick walls is a quiet sound.
 

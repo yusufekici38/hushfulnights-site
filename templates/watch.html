@@ -4,7 +4,7 @@
 <header class="page-head wrap">
   {{ ui_.breadcrumbs([('Home', '/'), ('Watch', '/watch/')]) }}
   <p class="eyebrow">The Hushful Nights collection</p>
-  <h1>Places to fall asleep</h1>
+  <h1>Places to fall asleep: ten-hour sleep ambiences</h1>
   <p class="lede">Long, calm scenes made for the end of the day. Every one is an original 3D render with sound synthesized from scratch: no stock footage, no music, no talking and no mid-roll ads.</p>
   <nav aria-label="Jump to a scene"><ul class="chips">
     {% for v in watch_videos %}<li><a href="#{{ v.key }}">{{ v.scene }}{% if v.length == '1 hour' %} &middot; 1 hr{% endif %}</a></li>{% endfor %}

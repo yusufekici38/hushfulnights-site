@@ -1,7 +1,7 @@
 ---
 title: "Cozy Bedroom Lighting: Warm, Low Light After Dark"
 short_title: Cozy Bedroom Lighting
-seo_title: Cozy Bedroom Lighting Ideas for Warm, Slow Evenings
+seo_title: "Cozy Bedroom Lighting Ideas (No Overhead Light Needed)"
 slug: soft-light-after-dark
 description: "Cozy bedroom lighting ideas: warm bulbs in plain terms, low lamps, three layers of light, taming glare and standby LEDs, and a soft path for the night."
 dek: Most bedrooms are lit like a kitchen. A few small changes, mostly lower and warmer, make the evening look and feel like the end of the day.
@@ -88,20 +88,22 @@ pins:
   title: "Switch Off the Big Light: Cozy Bedroom~Ideas"
   subtitle: Low lamps, warm bulbs and no glare
 keywords:
-- cozy bedroom lighting
-- cozy bedroom lighting ideas
-- warm light bulbs for bedroom
-- layered lighting bedroom
-- soft white vs daylight bulbs
+- "cozy bedroom lighting ideas"
+- "bedroom lighting without overhead light"
+- "2700K vs 3000K bedroom"
+- "soft white vs daylight bulbs"
+- "warm light bulbs for bedroom"
 faq:
-- q: What color temperature should bedroom bulbs be?
-  a: For a warm, evening look, choose bulbs around 2700K or lower, usually labeled soft white or warm white on the box. Bulbs marked daylight sit much higher on the scale and look crisp and white, which suits a desk or a garage more than a bedroom at night.
+- q: "What color temperature should bedroom bulbs be: 2700K or 3000K?"
+  a: For a warm, evening look, choose bulbs around 2700K or lower, usually labeled soft white or warm white on the box. 3000K still reads as warm but slightly whiter, so it suits a bedroom that doubles as a workspace. Bulbs marked daylight sit much higher on the scale and look crisp and white, which suits a desk or a garage more than a bedroom at night.
 - q: Do LED bulbs work with dimmer switches?
   a: Many do, but not all. Look for the word dimmable on the packaging and check that your dimmer is rated for LED bulbs, because an older dimmer can make some LEDs flicker or hum. Smart bulbs are another route, since they dim from an app without changing the switch.
 - q: How do I cover the light from chargers and standby LEDs?
   a: A small square of opaque electrical tape or a dot of removable putty covers most indicator lights. Purpose-made light-dimming stickers are also sold for this. Set clock displays to their lowest brightness or turn them away from the bed.
 - q: Can a salt lamp work as a night light?
   a: With its dimmer turned low it gives a soft amber glow that suits a bedroom or hallway. Keep it on a stable surface out of reach of pets, who may lick the salt, and switch it off when you leave the house. In humid rooms salt can attract moisture, so wipe it dry if it starts to look damp.
+- q: "How do I light a bedroom with no ceiling light?"
+  a: "Think of it as a head start: use three small sources instead of one big one. A lamp on each nightstand or a floor lamp in a corner gives the glow, a reading light handles the page, and plug-in wall sconces or a few flameless tea lights fill the gaps. Plug-in fixtures need no wiring, which suits renters."
 related:
 - rainy-night-reading-nook
 - evening-wind-down-ritual
@@ -173,7 +175,7 @@ Glare is the other half. A lamp shining across a glossy wall or a mirror bouncin
 Keep a short roll of black electrical tape in the nightstand drawer. New gadgets arrive with new little lights, and covering one takes about ten seconds.
 :::
 
-If you like a screen on in the evening, make it a slow scene at low brightness, like our [log cabin in a snowstorm](watch:cabin-10h).
+If you like a screen on in the evening, make it a slow scene at low brightness, like our [log cabin in a snowstorm](watch:cabin-10h), or build the whole evening around it with our [snowed-in cabin night at home](guide:snowy-cabin-night-at-home).
 
 [[video]]
 

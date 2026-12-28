@@ -1,9 +1,9 @@
 ---
 title: A Cozy Fireplace Night In (No Fireplace Needed)
 short_title: A Cozy Fireplace Night In (No Fireplace Needed)
-seo_title: Cozy Fireplace Night In, No Fireplace Needed
+seo_title: "Fireplace Ambiance Without a Fireplace: A Cozy Night In"
 slug: cozy-fireplace-night-in
-description: "A cozy fireplace night in, no fireplace needed: a fire video on a dimmed TV, low warm lights around the room and soft layers on the sofa, in three steps."
+description: "Fireplace ambiance without a fireplace: a fire video on a dimmed TV, low warm light around the room and soft layers on the sofa, step by step."
 dek: A real hearth is lovely, but the feeling of one is mostly light, warmth and sound. All three are easy to build in an ordinary living room.
 category: cozy-home
 also_in: []
@@ -98,11 +98,11 @@ pins:
   title: 3 Layers for a Cozy Fireplace~Night
   subtitle: A fire on the screen, warm light and a blanket
 keywords:
-- cozy night in at home
-- fireplace video on TV
-- cozy living room lighting
-- fireplace ambience without a fireplace
-- winter evening at home ideas
+- "fireplace ambiance without a fireplace"
+- "how to put a fireplace on your TV"
+- "fireplace video for TV"
+- "cozy night in ideas"
+- "fireplace date night at home"
 faq:
 - q: How bright should the TV be for a fireplace video?
   a: Lower than you think. Switch to a movie or cinema picture mode, choose the warmest color setting and turn the backlight or brightness down until the flames glow rather than shine. If the screen is the brightest thing in the corner of your eye, it is still too bright.
@@ -112,6 +112,10 @@ faq:
   a: Keep it just below the level of conversation. A real fire across the room is a quiet sound, and the crackle feels more natural when you half notice it than when it fills the room.
 - q: Can I leave the fireplace video running when I go to bed?
   a: A video has no flame, so it is simply a matter of preference. Many TVs have a sleep timer in the settings menu that turns the screen off after a set time, so the room does not glow all night.
+- q: "How do I put a fireplace on my TV?"
+  a: "Open YouTube or another video app on the smart TV itself, search for a fireplace video and pick a long one, such as our ten-hour crackling fireplace. Playing it from the TV's own app, rather than casting from a phone, keeps messages from popping up over the flames. Then switch the picture mode to Movie or Cinema and turn the brightness down."
+- q: "How can I make a living room feel cozy without a fireplace?"
+  a: "Recreate what a fire does to a room: switch off the overhead light, put a few small warm lights below eye level, give every seat a throw and add a quiet crackle from a fire video on a dimmed screen. A focal point helps too, so turn the sofa toward the screen or a shelf of tea lights rather than a blank wall."
 related:
 - snowy-cabin-night-at-home
 - soft-light-after-dark
@@ -183,7 +187,7 @@ A fire on the screen only feels real when the rest of the room agrees with it.
 
 ## A short plan for the evening
 
-A little shape turns a night in into an occasion.
+A little shape turns a night in into an occasion. Planning it as a date? Our [cozy Valentine's Day gifts for a night in](guide:valentines-cozy-night-in-gifts) end with a date-night-in box built around an evening like this one.
 
 1. **Before dark.** Check the tea light batteries, charge the book light and put the blankets out.
 2. **As it gets dark.** Overhead lights off, lamps and tea lights on, the fire on the screen with the brightness down.
