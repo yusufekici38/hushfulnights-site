@@ -1,0 +1,223 @@
+{
+ "train-wide": {
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1920,
+  "height": 1080,
+  "ratio": 0.5625
+ },
+ "train-lamp": {
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "width": 1190,
+  "height": 669,
+  "ratio": 0.56218
+ },
+ "cabin-wide": {
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1920,
+  "height": 1080,
+  "ratio": 0.5625
+ },
+ "cabin-sill": {
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "width": 1305,
+  "height": 734,
+  "ratio": 0.56245
+ },
+ "fireplace-wide": {
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1920,
+  "height": 1080,
+  "ratio": 0.5625
+ },
+ "fireplace-flames": {
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "width": 844,
+  "height": 475,
+  "ratio": 0.5628
+ },
+ "bus-wide": {
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1920,
+  "height": 1080,
+  "ratio": 0.5625
+ },
+ "bus-bokeh": {
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "width": 1229,
+  "height": 691,
+  "ratio": 0.56225
+ },
+ "flight-wide": {
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1920,
+  "height": 1080,
+  "ratio": 0.5625
+ },
+ "flight-glow": {
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "width": 1344,
+  "height": 756,
+  "ratio": 0.5625
+ },
+ "triptych": {
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1920,
+  "height": 1080,
+  "ratio": 0.5625
+ },
+ "hero-train": {
+  "widths": [
+   640,
+   960,
+   1280
+  ],
+  "width": 1280,
+  "height": 720,
+  "ratio": 0.5625
+ },
+ "hero-train-v": {
+  "widths": [
+   540,
+   720,
+   1080
+  ],
+  "width": 1080,
+  "height": 1920,
+  "ratio": 1.77778
+ },
+ "gift-red-ribbon": {
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "width": 2345,
+  "height": 1319,
+  "ratio": 0.56247,
+  "credit": {
+   "by": "hasan kurt",
+   "source": "Pexels",
+   "url": "https://www.pexels.com/photo/box-with-red-ribbon-11165819/",
+   "title": "Box with Red Ribbon"
+  }
+ },
+ "nook-armchair": {
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "width": 2400,
+  "height": 1350,
+  "ratio": 0.5625,
+  "credit": {
+   "by": "M. Omar",
+   "source": "Pexels",
+   "url": "https://www.pexels.com/photo/cozy-armchair-in-sunlit-living-room-corner-38171249/",
+   "title": "Cozy Armchair in Sunlit Living Room Corner"
+  }
+ },
+ "bedroom-lamp": {
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "width": 2400,
+  "height": 1350,
+  "ratio": 0.5625,
+  "credit": {
+   "by": "Markus Winkler",
+   "source": "Pexels",
+   "url": "https://www.pexels.com/photo/minimalist-bedroom-with-adjustable-lamp-31567419/",
+   "title": "Minimalist Bedroom with Adjustable Lamp"
+  }
+ },
+ "bedroom-night": {
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "width": 2400,
+  "height": 1350,
+  "ratio": 0.5625,
+  "credit": {
+   "by": "Ho\u00e0i Nam",
+   "source": "Pexels",
+   "url": "https://www.pexels.com/photo/cozy-bedroom-night-scene-with-table-lamp-28500445/",
+   "title": "Cozy Bedroom Night Scene with Table Lamp"
+  }
+ },
+ "tea-candles": {
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "width": 2400,
+  "height": 1350,
+  "ratio": 0.5625,
+  "credit": {
+   "by": "\u015fule",
+   "source": "Pexels",
+   "url": "https://www.pexels.com/photo/cozy-tea-and-candlelit-evening-reading-setup-36419031/",
+   "title": "Cozy Tea and Candlelit Evening Reading Setup"
+  }
+ }
+}

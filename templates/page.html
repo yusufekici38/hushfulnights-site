@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% import "partials.html" as ui_ %}
+{% block main %}
+<header class="page-head wrap-prose">
+  {{ ui_.breadcrumbs([('Home', '/'), (page.title, page.url)]) }}
+  <p class="eyebrow">{{ page.eyebrow }}</p>
+  <h1>{{ page.heading if page.heading is defined else page.title }}</h1>
+  {% if page.lede is defined %}<p class="lede">{{ page.lede }}</p>{% endif %}
+  {% if page.updated is defined %}<p class="meta"><span>Last updated <time datetime="{{ page.updated }}">{{ human_date(page.updated) }}</time></span></p>{% endif %}
+</header>
+<div class="page-body wrap-prose">
+  <div class="prose">
+    {{ body }}
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,236 @@
+# ---------------------------------------------------------------------------
+#  Products shown on the site (source list: ../amazon_affiliate/urunler.json)
+#
+#  Compliance rules for everything in this file:
+#   - No prices, price bands, star ratings, review counts, "best seller" or "#1".
+#   - No first-person use claims ("I use", "we tested"). We have not tested these.
+#   - No medical / health claims. Talk about light, sound, warmth and comfort.
+#   - facts: short, checkable statements from the maker's own pages, worded that way.
+#     Each guide picks up to 3 of them by id (cards.<key>.facts in the guide).
+#   - Everything else on a card (pick, why, good_for, consider) is written per guide,
+#     in the guide's front matter, so no two guides share card copy.
+#  Links are built by the site generator: amazon_base + asin + ?tag=amazon_tag.
+# ---------------------------------------------------------------------------
+
+mask:
+  asin: B07KC5DWCC
+  name: MZOO 3D Contoured Sleep Mask
+  type: Contoured sleep mask
+  icon: mask
+  facts:
+    cups: Contoured 3D eye cups, so the mask sits away from the eyelids
+    foam: Soft padded mask with an adjustable head strap
+    nose: Shaped to sit close around the nose bridge, where flat masks often let light in
+
+earplugs:
+  asin: B0051U7W32
+  name: Mack's Ultra Soft Foam Earplugs (50 pairs)
+  type: Soft foam earplugs
+  icon: earplugs
+  facts:
+    nrr: The maker lists a Noise Reduction Rating (NRR) of 33 dB
+    pairs: 50 pairs in a jar
+    foam: Very soft, low-pressure foam; the maker says to discard a pair after several uses
+
+dohm:
+  asin: B00HD0ELFK
+  name: Yogasleep Dohm Classic
+  type: Fan-based white noise machine
+  icon: fan
+  facts:
+    fan: A real internal fan makes the sound, with no audio files or loops
+    speeds: Low and high speed settings
+    collar: Tone and volume adjusted by twisting the cap and the collar
+    history: The maker traces the design back to 1962
+
+sunrise:
+  asin: B0093162RM
+  name: Philips SmartSleep Wake-up Light HF3520
+  type: Sunrise wake-up light
+  icon: sunrise
+  facts:
+    sunrise: Sunrise simulation brightens the lamp before the alarm (20 to 40 minutes, per the maker)
+    sunset: Sunset mode fades the light down at bedtime
+    sounds: Five natural wake-up sounds plus FM radio
+    brightness: 20 brightness settings, per the maker's leaflet
+
+weighted:
+  asin: B073429DV2
+  name: YnM Weighted Blanket (15 lb, 48 x 72 in)
+  type: Weighted blanket
+  icon: blanket
+  facts:
+    beads: Glass-bead fill sewn into small stitched pockets
+    weight: The maker suggests roughly 10 percent of body weight, plus about a pound
+    sizes: Sold in several sizes, weights and colors; this one is 48 x 72 in, 15 lb
+
+throw:
+  asin: B0157T1ZK2
+  name: Bedsure Fleece Throw Blanket (50 x 60 in)
+  type: Fleece throw blanket
+  icon: throw
+  facts:
+    fleece: Lightweight microfiber flannel fleece
+    colors: Sold in a wide range of colors
+    size: 50 x 60 in throw size, easy to fold into a bag
+
+saltlamp:
+  asin: B002LZUE76
+  name: Himalayan Glow Salt Lamp with Dimmer
+  type: Warm salt lamp
+  icon: saltlamp
+  facts:
+    crystal: Natural Himalayan salt crystal on a wooden base
+    dimmer: Dimmer switch on the cord for a very low setting
+    unique: Natural salt, so each lamp's shape and color vary a little
+
+diffuser:
+  asin: B01MR4Y0CZ
+  name: ASAKUKI 500 ml Essential Oil Diffuser (wood grain)
+  type: Cool-mist diffuser
+  icon: diffuser
+  facts:
+    tank: 500 ml water tank for long evenings
+    timer: Timer settings and automatic shut-off when the water runs out
+    light: Seven LED colors, and the light can be switched off
+
+booklight:
+  asin: B07WNRN9WQ
+  name: Glocusent Neck Reading Light
+  type: Neck book light
+  icon: necklight
+  facts:
+    arms: Two flexible arms, each with its own switch, that aim the light at the page
+    colors: Three color temperatures, from a warm yellow (3000K) to cool white
+    battery: USB-C rechargeable; the maker quotes up to 80 hours on one head at reading brightness
+
+candles:
+  asin: B01EDKGFGU
+  name: Homemory Flameless LED Tea Lights (12 pack)
+  type: Flickering LED tea lights
+  icon: candles
+  facts:
+    twelve: 12 battery-powered tea lights with a warm flicker
+    warm: Warm glow in a classic tea light shape, about 1.5 in across
+    noflame: No flame, smoke or melted wax
+    battery: Battery-powered, so no cords or outlets
+
+sleepphones:
+  asin: B07TPLZY74
+  name: MUSICOZY Bluetooth Sleep Mask Headphones
+  type: Sleep mask headphones
+  icon: sleepphones
+  facts:
+    speakers: Thin speakers sit inside a soft eye mask
+    bt: Bluetooth, with a rechargeable battery
+    style: Eye-mask style rather than a headband, so it also blocks light
+
+whatif:
+  asin: 0544272994
+  name: What If? by Randall Munroe
+  type: Book · Science and humor
+  format: Hardcover
+  icon: book
+  facts:
+    f1: Short, self-contained chapters, one question each
+    f2: Real science explained with clear diagrams and jokes
+    f3: Easy to dip in and out of before sleep
+
+whatif2:
+  asin: '0525537112'
+  name: What If? 2 by Randall Munroe
+  type: Book · Science and humor
+  format: Hardcover
+  icon: book
+  facts:
+    f1: All-new questions, so it works without the first book
+    f2: Short chapters for a few pages a night
+    f3: Diagrams and comics on almost every spread
+
+thingexplainer:
+  asin: 0544668251
+  name: Thing Explainer by Randall Munroe
+  type: Book · Illustrated science
+  format: Hardcover
+  icon: book
+  facts:
+    f1: Large-format illustrated diagrams
+    f2: Plain-language labels using a limited word list
+    f3: Good for browsing a page at a time
+
+shorthistory:
+  asin: 076790818X
+  name: A Short History of Nearly Everything by Bill Bryson
+  type: Book · Popular science
+  format: Paperback
+  icon: book
+  facts:
+    f1: Warm, funny narrative voice
+    f2: Covers cosmology, geology, chemistry and biology
+    f3: Chapters stand alone well enough for bedtime reading
+
+spoon:
+  asin: '0316051632'
+  name: The Disappearing Spoon by Sam Kean
+  type: Book · Chemistry stories
+  format: Paperback
+  icon: book
+  facts:
+    f1: Story-led chapters organized around the elements
+    f2: Strange history alongside the chemistry
+    f3: Good for readers who did not enjoy school chemistry
+
+elements:
+  asin: '1579128955'
+  name: The Elements by Theodore Gray
+  type: Book · Visual chemistry
+  format: Paperback
+  icon: book
+  facts:
+    f1: Full-page photography for each element
+    f2: Short, readable entries
+    f3: Works as a reference and as a browse
+
+otherminds:
+  asin: 0374537194
+  name: Other Minds by Peter Godfrey-Smith
+  type: Book · Animal minds
+  format: Paperback
+  icon: book
+  facts:
+    f1: Field observations from dives alongside the ideas
+    f2: Accessible, reflective writing
+    f3: Short enough to finish in a week of evenings
+
+skyjack:
+  asin: '0307451305'
+  name: 'Skyjack: The Hunt for D. B. Cooper by Geoffrey Gray'
+  type: Book · True mystery
+  format: Paperback
+  icon: book
+  facts:
+    f1: Reads like an investigation
+    f2: Real documents, interviews and suspects
+    f3: No gore; the puzzle is the point
+
+cleopatra:
+  asin: 0316001945
+  name: 'Cleopatra: A Life by Stacy Schiff'
+  type: Book · Ancient history
+  format: Paperback
+  icon: book
+  facts:
+    f1: Narrative history with a novelist's pace
+    f2: Grounded in the ancient sources
+    f3: Rich detail about Alexandria and Rome
+
+astro:
+  asin: 0393609391
+  name: Astrophysics for People in a Hurry by Neil deGrasse Tyson
+  type: Book · Space
+  format: Hardcover
+  icon: book
+  facts:
+    f1: Short chapters you can finish in one sitting
+    f2: Small, pocketable hardcover
+    f3: Plain-English explanations of big ideas

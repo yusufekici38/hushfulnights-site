@@ -1,0 +1,142 @@
+{# ----------------------------------------------------------------- product card #}
+{% macro amazon_button(c, label='See it on Amazon', cls='btn btn-amazon') %}
+<a class="{{ cls }}" href="{{ c.url }}" rel="sponsored nofollow noopener" target="_blank"><span class="nowrap">{{ label }}</span> <span class="paid">(paid link)</span><span class="sr-only"> (opens Amazon in a new tab)</span>{{ ui('external') }}</a>
+{% endmacro %}
+
+{% macro product_card(c) %}
+<section class="product" id="p-{{ c.key }}" aria-labelledby="p-{{ c.key }}-name">
+  <div class="product-head">
+    <div class="product-art" aria-hidden="true">{{ art(c.icon) }}</div>
+    <div class="product-title">
+      <p class="product-pick"><span class="product-index">{{ '%02d' % c.index }}</span> {{ c.pick }}</p>
+      <h3 id="p-{{ c.key }}-name">{{ c.name }}</h3>
+      <p class="product-type">{{ c.type }}{% if c.format is defined %} &middot; {{ c.format }}{% endif %}</p>
+    </div>
+    <div class="product-buy">{{ amazon_button(c) }}</div>
+  </div>
+  <p class="product-note"><strong>Why it&rsquo;s here:</strong> {{ c.why }}</p>
+  <div class="product-details">
+    <div>
+      <p class="product-label">{{ 'About the book' if c.icon == 'book' else 'From the maker&rsquo;s listing'|safe }}</p>
+      <ul class="product-features">
+        {% for f in c.facts_list %}<li>{{ f }}</li>{% endfor %}
+      </ul>
+    </div>
+    <div>
+      <p class="product-label">Good for</p>
+      <ul class="chips">
+        {% for t in c.good_for %}<li><span>{{ t }}</span></li>{% endfor %}
+      </ul>
+    </div>
+  </div>
+  <p class="product-consider"><strong>Worth knowing:</strong> {{ c.consider }}</p>
+</section>
+{% endmacro %}
+
+{# ----------------------------------------------------------------- shortlist #}
+{% macro shortlist(items, toc) %}
+<section class="shortlist" id="picks" aria-labelledby="shortlist-title">
+  <div class="shortlist-head">
+    <p class="shortlist-title" id="shortlist-title">The short list: {{ items|length }} picks</p>
+    <p class="shortlist-note">Tap a name for the details, or go straight to Amazon.</p>
+  </div>
+  <ol>
+    {% for c in items %}
+    <li>
+      <a class="sl-jump" href="#p-{{ c.key }}">{{ art(c.icon) }}<span class="sl-text"><span class="sl-type">{{ c.pick }}</span><span class="sl-name">{{ c.name }}</span></span></a>
+      <a class="sl-buy" href="{{ c.url }}" rel="sponsored nofollow noopener" target="_blank"><span class="sr-only">{{ c.name }} on </span>Amazon <span class="paid">(paid link)</span><span class="sr-only"> (opens Amazon in a new tab)</span>{{ ui('external') }}</a>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+<details class="toc toc-mobile">
+  <summary>In this guide</summary>
+  <ol>
+    {% for h in toc %}<li><a href="#{{ h.id }}">{{ h.text }}</a></li>{% endfor %}
+    <li><a href="#faq">Questions, answered</a></li>
+  </ol>
+</details>
+{% endmacro %}
+
+{% macro picks_summary(items) %}
+<section class="picks-summary" aria-labelledby="everything-title">
+  <h2 id="everything-title">Everything in this guide</h2>
+  <ol>
+    {% for c in items %}
+    <li>
+      <span class="ps-text"><a class="ps-name" href="#p-{{ c.key }}">{{ c.name }}</a><span class="ps-why">{{ c.summary_line }}</span></span>
+      <a class="sl-buy" href="{{ c.url }}" rel="sponsored nofollow noopener" target="_blank"><span class="sr-only">{{ c.name }} on </span>Amazon <span class="paid">(paid link)</span><span class="sr-only"> (opens Amazon in a new tab)</span>{{ ui('external') }}</a>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+{% endmacro %}
+
+{# ----------------------------------------------------------------- callouts #}
+{% macro block(kind, inner) %}
+{% if kind == 'pull' %}
+<blockquote class="pull">{{ inner }}</blockquote>
+{% else %}
+<aside class="tip" aria-label="{{ 'Tip' if kind == 'tip' else 'Note' }}">
+  {{ ui('info' if kind == 'note' else 'check') }}
+  <div class="tip-body"><p class="tip-label">{{ 'A small tip' if kind == 'tip' else 'Good to know' }}</p>{{ inner }}</div>
+</aside>
+{% endif %}
+{% endmacro %}
+
+{# ----------------------------------------------------------------- YouTube facade #}
+{% macro facade(v, sizes='(min-width: 70rem) 42rem, 100vw', priority=false) %}
+<a class="yt" href="{{ v.watch_url }}" data-yt="{{ v.id }}" data-title="{{ v.title }}"{% if v.scheduled %} data-premiere="{{ v.premiere_iso }}"{% endif %}>
+  {{ picture(v.poster, '', sizes, priority=priority) }}
+  <span class="yt-play" aria-hidden="true">{{ ui('play') }}</span>
+  <span class="yt-label">
+    <span class="badge">{{ v.length }}</span>
+    <span class="premiere-note badge badge-amber">Premieres {{ v.premiere_label }}</span>
+    <span><span class="sr-only">Play video: </span>{{ v.short_title }}</span>
+  </span>
+</a>
+{% endmacro %}
+
+{% macro video_figure(v, note, mode) %}
+<figure class="video" id="video">
+  <div class="video-frame">{{ facade(v) }}</div>
+  <figcaption>
+    {% if note %}{{ note }} {% endif %}<a href="{{ v.anchor }}">More about this scene</a>.
+    <small>The video loads from YouTube in privacy-enhanced mode only when you press play.</small>
+  </figcaption>
+</figure>
+{% endmacro %}
+
+{# ----------------------------------------------------------------- cards #}
+{% macro guide_card(g, feature=false, heading='h3', sizes='(min-width: 75rem) 24rem, (min-width: 40rem) 50vw, 100vw') %}
+<article class="card{{ ' is-feature' if feature }}">
+  <div class="media">{{ picture(g.hero, '', '(min-width: 56rem) 52vw, 100vw' if feature else sizes) }}</div>
+  <div class="card-body">
+    <p class="eyebrow">{{ g.cat.name }}</p>
+    <{{ heading }}><a href="{{ g.url }}">{{ g.title }}</a></{{ heading }}>
+    <p class="card-dek">{{ g.dek }}</p>
+    <p class="card-meta"><span>{{ ui('clock') }}{{ g.minutes }} min read</span><span>{{ g.products|length }} picks</span></p>
+  </div>
+</article>
+{% endmacro %}
+
+{% macro scene_card(v) %}
+<a class="scene" href="{{ v.anchor }}">
+  <div class="media">{{ picture(v.poster, '', '(min-width: 75rem) 15rem, (min-width: 40rem) 33vw, 100vw') }}</div>
+  {% if v.public %}<span class="badge">{{ v.length }}</span>{% else %}<span class="badge badge-amber">Premieres {{ v.coming_short }}</span>{% endif %}
+  <div class="scene-body">
+    <h3>{{ v.scene }}</h3>
+    <p class="scene-meta">{{ v.short_title }}</p>
+  </div>
+</a>
+{% endmacro %}
+
+{% macro breadcrumbs(items) %}
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    {% for name, url in items %}
+    {% if loop.last %}<li aria-current="page">{{ name }}</li>{% else %}<li><a href="{{ url }}">{{ name }}</a></li>{% endif %}
+    {% endfor %}
+  </ol>
+</nav>
+{% endmacro %}

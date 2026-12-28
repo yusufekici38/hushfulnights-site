@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% import "partials.html" as ui_ %}
+{% block main %}
+<header class="page-head wrap">
+  {{ ui_.breadcrumbs([('Home', '/'), ('Guides', '/guides/'), (cat.name, cat.url)]) }}
+  {{ art(cat.icon, 'art-icon head-icon') }}
+  <p class="eyebrow">{{ cat.guides|length }} guide{{ 's' if cat.guides|length != 1 }}</p>
+  <h1>{{ cat.name }}</h1>
+  <p class="lede">{{ cat.intro }}</p>
+  <nav aria-label="Filter guides by topic"><ul class="chips">
+    <li><a href="/guides/">All guides</a></li>
+    {% for c in categories.values() %}
+    <li><a href="{{ c.url }}"{% if c.slug == cat.slug %} aria-current="page"{% endif %}>{{ c.name }} <span class="count">{{ c.guides|length }}</span></a></li>
+    {% endfor %}
+  </ul></nav>
+</header>
+<section class="wrap" aria-label="{{ cat.name }} guides">
+  <div class="cards">
+    {% for g in cat.guides %}{{ ui_.guide_card(g, feature=(loop.first and cat.guides|length > 2), heading='h2') }}{% endfor %}
+  </div>
+</section>
+{% if cat_videos %}
+<section class="section" aria-labelledby="cat-watch">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Watch</p>
+        <h2 id="cat-watch">Scenes for this mood</h2>
+      </div>
+      <a class="text-link" href="/watch/">All videos {{ ui('arrow') }}</a>
+    </div>
+    <div class="scenes-grid">
+      {% for v in cat_videos %}{{ ui_.scene_card(v) }}{% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+{% endblock %}

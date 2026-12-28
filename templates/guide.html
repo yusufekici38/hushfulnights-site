@@ -1,0 +1,102 @@
+{% extends "base.html" %}
+{% import "partials.html" as ui_ %}
+{% block body_class %}page-guide{% endblock %}
+{% block main %}
+<article class="guide" aria-labelledby="guide-title">
+  <header class="guide-head wrap">
+    {{ ui_.breadcrumbs([('Home', '/'), ('Guides', '/guides/'), (g.cat.name, g.cat.url), (g.short_title, g.url)]) }}
+    <p class="eyebrow"><a href="{{ g.cat.url }}">{{ g.cat.name }}</a></p>
+    <h1 id="guide-title">{{ g.title }}</h1>
+    <p class="dek">{{ g.dek }}</p>
+    <p class="jump"><a class="btn btn-quiet btn-jump" href="#picks">Jump to the {{ g.products|length }} picks <span class="jump-arrow" aria-hidden="true">{{ ui('arrow') }}</span></a></p>
+  </header>
+
+  <figure class="guide-hero wrap-wide">
+    <div class="frame">
+      {{ picture(g.hero, g.hero_alt, '(min-width: 86rem) 86rem, 100vw', priority=true,
+         pin={'media': site.base_url ~ '/assets/pins/' ~ g.slug ~ '.jpg', 'description': g.pin_description, 'url': site.base_url ~ g.url}) }}
+    </div>
+    {% set cr = images[g.hero].credit if 'credit' in images[g.hero] else none %}
+    <figcaption>
+      {% if cr %}Photo: <a href="{{ cr.url }}" rel="noopener" target="_blank">{{ cr.by }} on {{ cr.source }}<span class="sr-only"> (opens in a new tab)</span></a>{% else %}A still from our own render{% if g.hero_video %}, <a href="{{ g.hero_video.anchor }}">{{ g.hero_video.short_title }}</a>{% endif %}{% endif %}.
+    </figcaption>
+  </figure>
+  <div class="guide-byline wrap-wide">
+    <p class="meta">
+      <span>By <a href="/about/">{{ site.author_name }}</a></span>
+      <span>Updated <time datetime="{{ g.updated.isoformat() }}">{{ human_date(g.updated) }}</time></span>
+      <span>{{ ui('clock') }}{{ g.minutes }} min read</span>
+    </p>
+  </div>
+
+  <div class="guide-layout wrap">
+    <nav class="toc toc-desktop" aria-label="In this guide">
+      <p class="toc-title">In this guide</p>
+      <ol>
+        {% for h in g.toc %}<li><a href="#{{ h.id }}">{{ h.text }}</a></li>{% endfor %}
+        <li><a href="#faq">Questions, answered</a></li>
+      </ol>
+      <p class="toc-side-note">Our picks are researched, not hands-on. <a href="#how-we-chose">How we chose them</a></p>
+    </nav>
+    <div class="guide-main">
+    <div class="prose">
+      {{ g.html|safe }}
+    </div>
+    <div class="guide-after">
+      {{ ui_.picks_summary(g.cards_ctx) }}
+      <section class="faq" aria-labelledby="faq">
+        <h2 id="faq">Questions, answered</h2>
+        <div class="faq-list">
+          {% for f in g.faq_html %}
+          <details{% if loop.first %} open{% endif %}>
+            <summary>{{ f.q }}</summary>
+            <p>{{ f.a }}</p>
+          </details>
+          {% endfor %}
+        </div>
+      </section>
+
+      <aside class="editorial-note" id="how-we-chose" aria-label="How we chose these products">
+        {{ ui('info') }}
+        <p><strong>How we chose these picks</strong>Researched, not hands-on. We compare each maker&rsquo;s listing with the exact problem in this guide and say who should skip each pick. We have not used these ourselves, and listings change, so check the details on Amazon before you buy. <a href="/affiliate-disclosure/">Read our full disclosure</a>.</p>
+      </aside>
+
+      <section class="pin-save" aria-labelledby="pin-title">
+        <div class="pin-img">
+          <picture>
+            <source type="image/avif" srcset="/assets/pins/{{ g.slug }}-500.avif 500w, /assets/pins/{{ g.slug }}-1000.avif 1000w" sizes="(min-width: 40rem) 13rem, 15rem">
+            <source type="image/webp" srcset="/assets/pins/{{ g.slug }}-500.webp 500w, /assets/pins/{{ g.slug }}-1000.webp 1000w" sizes="(min-width: 40rem) 13rem, 15rem">
+            <img src="/assets/pins/{{ g.slug }}.jpg" width="1000" height="1500" loading="lazy" decoding="async"
+              alt="Pinterest image: {{ g.pin_title }}, {{ g.pin_subtitle if g.pin_subtitle is defined else '' }}"
+              data-pin-media="{{ site.base_url }}/assets/pins/{{ g.slug }}.jpg"
+              data-pin-description="{{ g.pin_description }}" data-pin-url="{{ site.base_url }}{{ g.url }}">
+          </picture>
+        </div>
+        <div>
+          <p class="eyebrow">For later</p>
+          <h2 id="pin-title">Save this guide to Pinterest</h2>
+          <p>{{ g.pin_cta }}</p>
+          <div class="actions">
+            <a class="btn btn-quiet" href="https://www.pinterest.com/pin/create/button/?url={{ (site.base_url ~ g.url)|urlencode }}&amp;media={{ (site.base_url ~ '/assets/pins/' ~ g.slug ~ '.jpg')|urlencode }}&amp;description={{ g.pin_description|urlencode }}" rel="noopener" target="_blank">{{ ui('pin') }} Save to Pinterest<span class="sr-only"> (opens in a new tab)</span></a>
+            <a class="btn btn-quiet" href="{{ site.pinterest_url }}" rel="noopener" target="_blank">Our boards<span class="sr-only"> (opens in a new tab)</span></a>
+          </div>
+        </div>
+      </section>
+    </div>
+    </div>
+  </div>
+
+  <section class="related wrap" aria-labelledby="related-title">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Keep reading</p>
+        <h2 id="related-title">More for slow evenings</h2>
+      </div>
+      <a class="text-link" href="/guides/">All guides {{ ui('arrow') }}</a>
+    </div>
+    <div class="cards">
+      {% for r in g.related_guides %}{{ ui_.guide_card(r) }}{% endfor %}
+    </div>
+  </section>
+</article>
+{% endblock %}

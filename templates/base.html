@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="{{ site.language }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{ title }}</title>
+<meta name="description" content="{{ description }}">
+<link rel="canonical" href="{{ canonical }}">
+<meta name="robots" content="{{ robots }}">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self'; font-src 'self'; style-src 'self' {{ css_hash }}; script-src 'self'; frame-src https://www.youtube-nocookie.com; connect-src 'self'; manifest-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#0a0f1e">
+<meta name="color-scheme" content="dark">
+<link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+{% if preload_image %}
+{% set im = images[preload_image] %}
+{% if preload_image ~ '-v' in images %}{% set iv = images[preload_image ~ '-v'] %}
+<link rel="preload" as="image" type="image/avif" media="(max-width: 47.99rem)" href="/assets/img/{{ preload_image }}-v-{{ iv.widths[1] }}.avif" imagesrcset="{% for w in iv.widths %}/assets/img/{{ preload_image }}-v-{{ w }}.avif {{ w }}w{{ ', ' if not loop.last }}{% endfor %}" imagesizes="100vw" fetchpriority="high">
+{% endif %}
+<link rel="preload" as="image" type="image/avif" media="(min-width: 48rem)" href="/assets/img/{{ preload_image }}-{{ im.widths[1] }}.avif" imagesrcset="{% for w in im.widths %}/assets/img/{{ preload_image }}-{{ w }}.avif {{ w }}w{{ ', ' if not loop.last }}{% endfor %}" imagesizes="100vw" fetchpriority="high">
+{% endif %}
+<style>{{ css_inline }}</style>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="{{ site.name }} guides" href="/feed.xml">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:locale" content="{{ site.locale }}">
+<meta property="og:type" content="{{ og_type }}">
+<meta property="og:title" content="{{ og_title if og_title is defined else title }}">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:image" content="{{ og_image.url }}">
+<meta property="og:image:width" content="{{ og_image.width }}">
+<meta property="og:image:height" content="{{ og_image.height }}">
+<meta property="og:image:alt" content="{{ og_image_alt }}">
+{% if article_meta %}
+<meta property="article:published_time" content="{{ article_meta.published }}">
+<meta property="article:modified_time" content="{{ article_meta.modified }}">
+<meta property="article:author" content="{{ site.base_url }}/about/">
+<meta property="article:section" content="{{ article_meta.section }}">
+{% for t in article_meta.tags %}
+<meta property="article:tag" content="{{ t }}">
+{% endfor %}
+{% endif %}
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ og_title if og_title is defined else title }}">
+<meta name="twitter:description" content="{{ description }}">
+<meta name="twitter:image" content="{{ og_image.url }}">
+<meta name="twitter:image:alt" content="{{ og_image_alt }}">
+{% if site.pinterest_domain_verify is defined and site.pinterest_domain_verify %}
+<meta name="p:domain_verify" content="{{ site.pinterest_domain_verify }}">
+{% endif %}
+{% for block in jsonld %}{{ ld(block) }}{% endfor %}
+<script src="{{ js_src }}" defer></script>
+</head>
+<body class="{% block body_class %}{% endblock %}">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header{{ ' is-overlay' if header_overlay }}">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">{{ brand_svg }}<span>{{ site.name }}</span></a>
+    <nav class="main-nav" aria-label="Main">
+      <ul>
+        {% for item in site.nav %}
+        <li><a href="{{ item.url }}"{% if path == item.url %} aria-current="page"{% elif section and item.url == '/' ~ section ~ '/' %} class="is-section"{% endif %}>{{ item.label }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+  </div>
+</header>
+{% if has_affiliate %}
+<div class="disclosure-band" role="note" aria-label="Affiliate disclosure">
+  <div class="wrap">
+    <p>{{ ui('info') }}<span><strong>{{ site.disclosure_short }}</strong> Links marked <span class="paid-sample">(paid link)</span> earn us a commission at no extra cost to you. <a href="/affiliate-disclosure/">How we choose products</a></span></p>
+  </div>
+</div>
+{% endif %}
+<main id="main" tabindex="-1">
+{% block main %}{% endblock %}
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="/">{{ brand_svg }}<span>{{ site.name }}</span></a>
+      <p>Ten-hour ambiences and calm, honest guides for slow, cozy nights. Every scene is an original render with sound designed from scratch.</p>
+      <p class="footer-social">
+        <a href="{{ site.youtube_url }}" rel="noopener" target="_blank">{{ ui('youtube') }}YouTube<span class="sr-only"> (opens in a new tab)</span></a>
+        <a href="{{ site.pinterest_url }}" rel="noopener" target="_blank">{{ ui('pin') }}Pinterest<span class="sr-only"> (opens in a new tab)</span></a>
+      </p>
+    </div>
+    <nav aria-label="Guide topics">
+      <h2>Guides</h2>
+      <ul>
+        {% for c in categories.values() %}
+        <li><a href="/guides/{{ c.slug }}/">{{ c.name }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+    <nav aria-label="Hushful Nights">
+      <h2>Hushful Nights</h2>
+      <ul>
+        <li><a href="/guides/">All guides</a></li>
+        <li><a href="/watch/">Watch the scenes</a></li>
+        <li><a href="/about/">About us</a></li>
+        <li><a href="/contact/">Contact</a></li>
+        <li><a href="/feed.xml">RSS feed</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Policies">
+      <h2>Policies</h2>
+      <ul>
+        <li><a href="/affiliate-disclosure/">Affiliate disclosure</a></li>
+        <li><a href="/privacy/">Privacy policy</a></li>
+        <li><a href="/terms/">Terms of use</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap footer-legal">
+    <p class="footer-disclosure"><strong>{{ site.disclosure_short }}</strong> Product links on this site are marked (paid link).</p>
+    <p>Our guides are for relaxation and general information only. They are not medical advice. We do not use cookies, analytics or ad trackers.</p>
+    <p>&copy; {{ year }} {{ site.name }}. Videos, words and most images on this site are our own original work; credited photos are from Pexels.</p>
+  </div>
+</footer>
+</body>
+</html>

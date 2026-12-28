@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+media/build/
+dist/
+*.pyc
+qa/lighthouse/
+qa/
+ELESTIRI.md
+DUZELTMELER.md
+QA_RAPORU.md
+*.bak2812

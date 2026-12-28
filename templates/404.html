@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% import "partials.html" as ui_ %}
+{% block main %}
+<section class="notfound wrap">
+  <div>
+    {{ art('moon') }}
+    <p class="eyebrow">Error 404</p>
+    <h1>This page drifted off to sleep.</h1>
+    <p>The link may be old, or the page may have moved. Here are a few quiet places to go instead.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="/">Back to the homepage</a>
+      <a class="btn btn-quiet" href="/guides/">Browse the guides</a>
+      <a class="btn btn-quiet" href="/watch/">Watch the scenes</a>
+    </div>
+  </div>
+</section>
+<section class="wrap" aria-labelledby="nf-guides">
+  <h2 id="nf-guides" class="sr-only">Popular guides</h2>
+  <div class="cards">
+    {% for g in guides %}{{ ui_.guide_card(g) }}{% endfor %}
+  </div>
+</section>
+{% endblock %}

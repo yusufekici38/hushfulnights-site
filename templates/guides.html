@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% import "partials.html" as ui_ %}
+{% block main %}
+<header class="page-head wrap">
+  {{ ui_.breadcrumbs([('Home', '/'), ('Guides', '/guides/')]) }}
+  <p class="eyebrow">{{ guides|length }} guides</p>
+  <h1>Guides for slow, cozy nights</h1>
+  <p class="lede">Calm, practical ideas for the hours after dark: how to make a room feel quieter and warmer, what to pack for a night journey, and what to read when the rain starts.</p>
+  <nav aria-label="Filter guides by topic"><ul class="chips">
+    <li><a href="/guides/" aria-current="page">All <span class="count">{{ guides|length }}</span></a></li>
+    {% for c in categories.values() %}
+    <li><a href="{{ c.url }}">{{ c.name }} <span class="count">{{ c.guides|length }}</span></a></li>
+    {% endfor %}
+  </ul></nav>
+</header>
+<section class="wrap" aria-label="All guides">
+  <div class="cards">
+    {% for g in guides %}{{ ui_.guide_card(g, feature=loop.first, heading='h2') }}{% endfor %}
+  </div>
+</section>
+{% endblock %}

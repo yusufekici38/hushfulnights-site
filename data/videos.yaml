@@ -1,0 +1,93 @@
+# ---------------------------------------------------------------------------
+#  Hushful Nights videos (source metas: ../uyku_kanali/videolar/*/yukleme_meta.json)
+#
+#  id:          YouTube video ID. Leave empty (null) until the upload exists.
+#  publish_at:  premiere time. Before this time (at build) the video is shown
+#               as "Premieres ..." and is not embedded or marked up as VideoObject.
+#  poster:      image key from data/images.yaml (our own render, never a YouTube thumbnail).
+#  After a video goes public (or gets an ID) just rebuild the site.
+# ---------------------------------------------------------------------------
+
+fireplace-10h:
+  id: fGJzpTnbY8k
+  title: Cozy Crackling Fireplace — Fire Sounds for Sleep, Study and Relaxing
+  short_title: Cozy Crackling Fireplace
+  scene: Fireplace
+  length: 10 hours
+  duration: PT10H
+  publish_at: 2026-12-26T01:00:00+03:00
+  poster: fireplace-wide
+  summary: >-
+    A slow wood fire in an old brick hearth: soft flames, gentle crackles and
+    glowing coals for ten hours. No music, no talking, no mid-roll ads.
+  hear: ["A soft, steady fire roar", "Gentle crackles and the odd quiet pop", "The faint hiss of burning wood"]
+
+train-10h:
+  id: RLG03G9hcIc
+  title: Rain on a Cozy Night Train Window — Train and Rain Sounds for Sleep
+  short_title: Rain on a Night Train Window
+  scene: Night train
+  length: 10 hours
+  duration: PT10H
+  publish_at: 2026-12-25T14:00:00+03:00
+  poster: train-wide
+  summary: >-
+    A warm sleeper cabin on a slow night train. Rain slides down the window,
+    village lights shimmer on a dark lake and the rails keep a gentle rhythm.
+  hear: ["Rain on the window and the carriage roof", "The soft clickety-clack of the rails", "A deep, gentle train rumble"]
+
+cabin-10h:
+  id: KaVk8RuAEME
+  title: Snowstorm Outside a Cozy Log Cabin — Crackling Fire and Blizzard Wind
+  short_title: Snowstorm Outside a Log Cabin
+  scene: Snowy cabin
+  length: 10 hours
+  duration: PT10H
+  publish_at: 2026-12-28T21:00:00+03:00
+  poster: cabin-wide
+  summary: >-
+    A warm log cabin while a snowstorm blows past the window: a softly
+    crackling fire inside, muffled winter wind outside, a candle on the sill.
+  hear: ["A calm wood fire with gentle crackles", "Snowstorm wind muffled by thick log walls", "Fine snow brushing against the glass"]
+
+bus-10h:
+  id: null
+  title: Rainy Night Bus Ride Through the City — Rain and Soft Bus Sounds
+  short_title: Rainy Night Bus Ride
+  scene: Night bus
+  length: 10 hours
+  duration: PT10H
+  publish_at: 2026-12-29T21:00:00+03:00
+  poster: bus-wide
+  summary: >-
+    A window seat on a quiet night bus. Rain runs down the glass and the city
+    lights melt into soft circles as the bus rolls through wet streets.
+  hear: ["Steady rain on the roof", "Small drops ticking on the window", "A low engine hum and wet tires on the road"]
+
+flight-10h:
+  id: null
+  title: Night Flight Above Moonlit Clouds — Airplane Cabin White Noise
+  short_title: Night Flight Above the Clouds
+  scene: Night flight
+  length: 10 hours
+  duration: PT10H
+  publish_at: 2027-01-05T21:00:00+03:00
+  poster: flight-wide
+  summary: >-
+    A window seat on a dimmed night flight. The wingtip light glows red above
+    a sea of moonlit clouds and the cabin hums with deep, steady white noise.
+  hear: ["The deep, even rush of air along the fuselage", "A low engine hum", "The soft hiss of cabin air"]
+
+train-pov-1h:
+  id: AziILWcX0to
+  title: "POV: You Fall Asleep on a Rainy Night Train — 1 Hour"
+  short_title: "POV: Falling Asleep on a Night Train"
+  scene: Night train
+  length: 1 hour
+  duration: PT1H
+  publish_at: 2027-01-01T14:00:00+03:00
+  poster: train-lamp
+  summary: >-
+    One hour in the lower bunk of a sleeper cabin. At the end your eyes slowly
+    close and the sound fades away, so nothing wakes you. Made for naps.
+  hear: ["Rain on glass", "A gentle rail rhythm", "Now and then a quiet station sliding by"]

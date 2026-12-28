@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% import "partials.html" as ui_ %}
+{% block main %}
+<header class="page-head wrap">
+  {{ ui_.breadcrumbs([('Home', '/'), ('Watch', '/watch/')]) }}
+  <p class="eyebrow">The Hushful Nights collection</p>
+  <h1>Places to fall asleep</h1>
+  <p class="lede">Long, calm scenes made for the end of the day. Every one is an original 3D render with sound synthesized from scratch: no stock footage, no music, no talking and no mid-roll ads.</p>
+  <nav aria-label="Jump to a scene"><ul class="chips">
+    {% for v in watch_videos %}<li><a href="#{{ v.key }}">{{ v.scene }}{% if v.length == '1 hour' %} &middot; 1 hr{% endif %}</a></li>{% endfor %}
+  </ul></nav>
+</header>
+<div class="wrap watch-list">
+  {% for v in watch_videos %}
+  <section class="watch-item{{ ' coming' if not v.id }}" id="{{ v.key }}" aria-labelledby="{{ v.key }}-title">
+    <div class="video-frame">
+      {% if v.id %}
+        {{ ui_.facade(v, '(min-width: 60rem) 44rem, 100vw', priority=loop.first) }}
+      {% else %}
+        {{ picture(v.poster, '', '(min-width: 60rem) 44rem, 100vw') }}
+        <div class="coming-overlay"><span class="badge badge-amber">Coming soon</span><strong>Premieres {{ v.coming_label }}</strong></div>
+      {% endif %}
+    </div>
+    <div>
+      <p class="eyebrow">{{ v.scene }} &middot; {{ v.length }}</p>
+      <h2 id="{{ v.key }}-title">{{ v.short_title }}</h2>
+      <p class="summary">{{ v.summary }}</p>
+      <p class="hear-label">What you&rsquo;ll hear</p>
+      <ul class="hear-list">
+        {% for h in v.hear %}<li>{{ ui('check') }}<span>{{ h }}</span></li>{% endfor %}
+      </ul>
+      <div class="actions">
+        {% if v.id %}
+        <a class="btn btn-quiet" href="{{ v.watch_url }}" rel="noopener" target="_blank">{{ ui('youtube') }} Open on YouTube<span class="sr-only"> (opens in a new tab)</span></a>
+        {% else %}
+        <a class="btn btn-quiet" href="{{ site.youtube_subscribe_url }}" rel="noopener" target="_blank">{{ ui('youtube') }} Subscribe to get it first<span class="sr-only"> (opens in a new tab)</span></a>
+        {% endif %}
+      </div>
+      {% if v.in_guides %}
+      <p class="guides-for">Pairs with: {% for g in v.in_guides %}<a href="{{ g.url }}">{{ g.short_title }}</a>{{ ', ' if not loop.last }}{% endfor %}</p>
+      {% endif %}
+    </div>
+  </section>
+  {% endfor %}
+</div>
+<section class="section" aria-labelledby="watch-tips">
+  <div class="wrap-prose prose">
+    <h2 id="watch-tips">Listening tips</h2>
+    <p>Keep the volume low, set a sleep timer on your TV or phone and dim or turn off the screen once the scene is playing. The one-hour versions fade out at the end so nothing wakes you. Videos play from YouTube in privacy-enhanced mode only after you press play; YouTube may show an ad before a video starts.</p>
+    <p>Looking for the right sound for tonight? Read <a href="/guides/rain-fire-or-train-sleep-sounds/">Rain, Fire or Train? Choosing a Sleep Sound</a>.</p>
+  </div>
+</section>
+{% endblock %}

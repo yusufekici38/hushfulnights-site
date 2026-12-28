@@ -1,0 +1,135 @@
+{% extends "base.html" %}
+{% import "partials.html" as ui_ %}
+{% block body_class %}page-home{% endblock %}
+{% block main %}
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-media">
+    {% set hv = images['hero-train-v'] %}{% set hh = images['hero-train'] %}
+    <picture>
+      <source media="(max-width: 47.99rem)" type="image/avif" srcset="{% for w in hv.widths %}/assets/img/hero-train-v-{{ w }}.avif {{ w }}w{{ ', ' if not loop.last }}{% endfor %}" sizes="100vw" width="1080" height="1920">
+      <source media="(max-width: 47.99rem)" type="image/webp" srcset="{% for w in hv.widths %}/assets/img/hero-train-v-{{ w }}.webp {{ w }}w{{ ', ' if not loop.last }}{% endfor %}" sizes="100vw" width="1080" height="1920">
+      <source media="(max-width: 47.99rem)" srcset="{% for w in hv.widths %}/assets/img/hero-train-v-{{ w }}.jpg {{ w }}w{{ ', ' if not loop.last }}{% endfor %}" sizes="100vw" width="1080" height="1920">
+      <source type="image/avif" srcset="{% for w in hh.widths %}/assets/img/hero-train-{{ w }}.avif {{ w }}w{{ ', ' if not loop.last }}{% endfor %}" sizes="100vw">
+      <source type="image/webp" srcset="{% for w in hh.widths %}/assets/img/hero-train-{{ w }}.webp {{ w }}w{{ ', ' if not loop.last }}{% endfor %}" sizes="100vw">
+      <img src="/assets/img/hero-train-960.jpg" srcset="{% for w in hh.widths %}/assets/img/hero-train-{{ w }}.jpg {{ w }}w{{ ', ' if not loop.last }}{% endfor %}" sizes="100vw" width="1280" height="720"
+        alt="A sleeper-cabin window at night: rain on the glass, lights on a dark lake and a small lamp glowing on the table" fetchpriority="high" decoding="async">
+    </picture>
+    <video class="hero-video" muted playsinline loop preload="none" aria-hidden="true" tabindex="-1"
+      data-webm="/assets/video/hero-train.webm" data-mp4="/assets/video/hero-train.mp4"
+      data-webm-sm="/assets/video/hero-train-sm.webm" data-mp4-sm="/assets/video/hero-train-sm.mp4"
+      data-webm-v="/assets/video/hero-train-v.webm" data-mp4-v="/assets/video/hero-train-v.mp4"></video>
+  </div>
+  <div class="wrap hero-content">
+    <p class="eyebrow reveal"><span><span class="nowrap">Sleep ambiences</span> &middot; <span class="nowrap">Cozy-night guides</span></span></p>
+    <h1 id="hero-title" class="reveal">Cozy nights, <em>softly</em> made.</h1>
+    <p class="lede reveal">Ten-hour rain, fire and night-journey scenes for falling asleep, and calm, honest guides to the light, warmth and quiet that make an evening feel like this.</p>
+    <div class="hero-actions reveal">
+      <a class="btn btn-primary" href="/guides/">Explore the guides {{ ui('arrow') }}</a>
+      <a class="btn btn-ghost" href="/watch/">{{ ui('play') }} Watch the scenes</a>
+    </div>
+  </div>
+  <div class="hero-foot">
+    <span class="hero-caption">Now showing: rain on a night-train window</span>
+    <button class="hero-toggle" type="button" aria-pressed="false" aria-label="Pause background video" hidden>
+      <span class="i-pause">{{ ui('pause') }}</span><span class="i-play">{{ ui('play') }}</span>
+    </button>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="scenes-title">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Tonight&rsquo;s scenes</p>
+        <h2 id="scenes-title">Pick a place to fall asleep</h2>
+        <p class="section-lede">Original 3D scenes with sound built from scratch. No music, no talking, no mid-roll ads.</p>
+      </div>
+      <a class="text-link" href="/watch/">All videos {{ ui('arrow') }}</a>
+    </div>
+    <div class="scenes-grid">
+      {% for v in scene_videos %}{{ ui_.scene_card(v) }}{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="guides-title">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Fresh guides</p>
+        <h2 id="guides-title">Make your evening feel like this</h2>
+        <p class="section-lede">Practical, researched ideas for light, warmth, sound and good books. No hype and no invented experiences.</p>
+      </div>
+      <a class="text-link" href="/guides/">All {{ guides|length }} guides {{ ui('arrow') }}</a>
+    </div>
+    <div class="cards">
+      {% for g in guides[:7] %}{{ ui_.guide_card(g, feature=loop.first) }}{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="topics-title">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Browse by mood</p>
+        <h2 id="topics-title">Five ways into a slower night</h2>
+      </div>
+    </div>
+    <div class="topics">
+      {% for c in categories.values() %}
+      <a class="topic" href="{{ c.url }}">
+        {{ art(c.icon) }}
+        <h3>{{ c.name }}</h3>
+        <p>{{ c.blurb }}</p>
+        <span class="count">{{ c.guides|length }} guide{{ 's' if c.guides|length != 1 }}</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="promise-title">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">How this site works</p>
+        <h2 id="promise-title">Quiet, honest and ours</h2>
+      </div>
+      <a class="text-link" href="/about/">About Hushful Nights {{ ui('arrow') }}</a>
+    </div>
+    <div class="promise-grid">
+      <div class="promise">
+        <p class="num">i.</p>
+        <h3>Original scenes</h3>
+        <p>Our videos are 3D scenes we build and light ourselves, with sound designed from scratch, and most images here are frames from them. A few rooms come from credited free-license photos. Never product photos.</p>
+      </div>
+      <div class="promise">
+        <p class="num">ii.</p>
+        <h3>Honest picks</h3>
+        <p>We research products against the problem they solve and say who they suit and who should skip them. We never claim experience we don&rsquo;t have, and we never fake enthusiasm.</p>
+      </div>
+      <div class="promise">
+        <p class="num">iii.</p>
+        <h3>No tracking</h3>
+        <p>No cookies, no analytics, no ad trackers. Videos load from YouTube only when you press play. Links to Amazon are clearly marked (paid link).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="channel-title">
+  <div class="wrap">
+    <div class="channel-cta">
+      {{ picture('cabin-wide', '', '(min-width: 75rem) 74rem, 100vw') }}
+      <p class="eyebrow">On YouTube</p>
+      <h2 id="channel-title">A new quiet place every week</h2>
+      <p>Fireplaces, rainy rides and snowy cabins, ten hours long, with one-hour versions that fade out gently at the end.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="{{ site.youtube_subscribe_url }}" rel="noopener" target="_blank">{{ ui('youtube') }} Subscribe on YouTube<span class="sr-only"> (opens in a new tab)</span></a>
+        <a class="btn btn-ghost" href="{{ site.pinterest_url }}" rel="noopener" target="_blank">{{ ui('pin') }} Follow on Pinterest<span class="sr-only"> (opens in a new tab)</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

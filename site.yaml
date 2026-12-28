@@ -1,0 +1,108 @@
+# ---------------------------------------------------------------------------
+#  Hushful Nights — single site configuration
+#  Change values here, then run:  .venv/Scripts/python.exe tools/build.py
+# ---------------------------------------------------------------------------
+
+name: Hushful Nights
+domain: hushfulnights.com
+base_url: https://hushfulnights.com          # canonical origin, no trailing slash
+language: en-US
+locale: en_US
+tagline: Cozy nights, softly made.
+description: >-
+  Ten-hour rain, fireplace and night-journey ambiences, plus calm, honest guides
+  to the light, warmth and quiet that make an evening feel cozy.
+
+# --- Amazon Associates -------------------------------------------------------
+# ONE value controls every affiliate link on the site. To switch to a
+# site-specific tracking ID later, change only this line and rebuild.
+amazon_tag: hushfulweb-20
+amazon_base: https://www.amazon.com/dp/       # links = amazon_base + ASIN + ?tag=amazon_tag
+
+disclosure_short: >-
+  As an Amazon Associate I earn from qualifying purchases.
+disclosure_long: >-
+  As an Amazon Associate I earn from qualifying purchases. Links marked
+  (paid link) earn us a commission at no extra cost to you.
+
+# --- Contact -----------------------------------------------------------------
+# Placeholder address: set up forwarding at the registrar (Turhost) before launch.
+contact_email: contact@hushfulnights.com
+
+# --- Social / channels ------------------------------------------------------
+youtube_url: https://www.youtube.com/@hushfulnights
+youtube_subscribe_url: https://www.youtube.com/@hushfulnights?sub_confirmation=1
+pinterest_url: https://www.pinterest.com/hushfulnights/
+tidbit_url: https://www.youtube.com/@tidbittheater
+
+# --- Editorial ----------------------------------------------------------------
+author_name: The Hushful Nights team
+founded: 2026
+words_per_minute: 230
+timezone_label: TRT (UTC+3)
+
+# --- Home page order (first = large feature card) ---------------------------
+featured:
+  - valentines-cozy-night-in-gifts
+  - night-train-nap-kit
+  - cozy-fireplace-night-in
+  - snowy-cabin-night-at-home
+  - rainy-night-reading-nook
+  - rain-fire-or-train-sleep-sounds
+  - bedtime-books-that-spark-wonder
+  - soft-light-after-dark
+  - white-noise-machine-vs-sound-videos
+  - evening-wind-down-ritual
+
+# --- Navigation -----------------------------------------------------------------
+nav:
+  - { label: Guides, url: /guides/ }
+  - { label: Watch, url: /watch/ }
+  - { label: About, url: /about/ }
+
+categories:
+  - slug: sleep-atmosphere
+    name: Sleep Atmosphere
+    icon: moon
+    image: bedroom-night
+    videos: [train-pov-1h, flight-10h]
+    blurb: Sound, darkness and the small details that make a bedroom feel like night.
+    intro: >-
+      Guides to the parts of a bedroom you notice most once the lights go out:
+      what you hear, how dark it gets and how the last hour before bed feels.
+  - slug: cozy-home
+    name: Cozy Home
+    icon: home
+    image: fireplace-wide
+    videos: [fireplace-10h, cabin-10h]
+    blurb: Lamplight, warm textures and long winter evenings in.
+    intro: >-
+      Warm light, soft layers and slow evenings at home: practical ideas for
+      making a room feel like the inside of one of our videos.
+  - slug: bedtime-reading
+    name: Bedtime Reading
+    icon: book
+    image: nook-armchair
+    videos: [train-pov-1h, bus-10h]
+    blurb: Reading nooks, book lights and books that make you curious.
+    intro: >-
+      Everything for the last chapter of the day: where to read, how to light
+      the page without lighting the room, and what to read next.
+  - slug: night-journeys
+    name: Night Journeys
+    icon: train
+    image: bus-wide
+    videos: [train-10h, bus-10h, flight-10h]
+    blurb: Resting well on night trains, buses and long flights.
+    intro: >-
+      Trains, buses and planes after dark. What to pack, how to block light and
+      noise in a seat or a bunk, and the sounds that make the trip feel calm.
+  - slug: gifts
+    name: Gifts
+    icon: gift
+    image: gift-red-ribbon
+    videos: [fireplace-10h]
+    blurb: Cozy night-in gifts for the people who love slow evenings.
+    intro: >-
+      Gift ideas built around a quiet evening: warm layers, soft light and good
+      books, chosen to suit the person and the evening you have in mind.
