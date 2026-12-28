@@ -258,15 +258,14 @@ strangers:
     length: The maker suggests a few cards in 10 to 15 minutes, or all three levels for a longer night
 
 qanda:
-  asin: 0593578090
-  name: "Our Q&A a Day (Hearts): 3-Year Journal for 2 People"
+  asin: "0770436684"
+  name: "Our Q&A a Day: 3-Year Journal for 2 People"
   type: Guided journal for two
-  format: Hardcover
+  format: Journal
   icon: journal
   facts:
     daily: One question a day, with room for both partners to write a sentence or two
     years: Each question comes back the next year, so the journal covers three years
-    size: 368-page hardcover, about 5.5 x 7 in
 
 lovepoems:
   asin: 0679429069

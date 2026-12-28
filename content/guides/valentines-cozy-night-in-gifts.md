@@ -113,7 +113,6 @@ cards:
     facts:
     - daily
     - years
-    - size
     good_for:
     - Keepers of cards and notes
     - Bedside routines
