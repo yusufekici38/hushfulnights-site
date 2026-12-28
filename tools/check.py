@@ -161,8 +161,22 @@ def resolve(href: str, page_rel: str) -> Path | None:
     return target
 
 
+VERIFY_FILE = re.compile(r"^google[0-9a-f]{8,}\.html$")
+
+
+def is_verification_stub(f: Path) -> bool:
+    """Search-engine ownership files (Google Search Console HTML file method) are not pages."""
+    if f.parent != DIST or not VERIFY_FILE.match(f.name):
+        return False
+    body = f.read_text(encoding="utf-8", errors="replace").strip()
+    return body == f"google-site-verification: {f.name}"
+
+
 def main() -> int:
-    pages = sorted(DIST.rglob("*.html"))
+    pages = sorted(f for f in DIST.rglob("*.html") if not is_verification_stub(f))
+    stubs = [f.name for f in DIST.glob("google*.html") if is_verification_stub(f)]
+    if stubs:
+        print(f"verification files (skipped as pages): {', '.join(stubs)}")
     parsed: dict[str, Page] = {}
     for f in pages:
         rel = str(f.relative_to(DIST)).replace("\\", "/")
