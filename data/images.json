@@ -219,5 +219,56 @@
    "url": "https://www.pexels.com/photo/cozy-tea-and-candlelit-evening-reading-setup-36419031/",
    "title": "Cozy Tea and Candlelit Evening Reading Setup"
   }
+ },
+ "hotel-bed": {
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "width": 2600,
+  "height": 1462,
+  "ratio": 0.56231,
+  "credit": {
+   "by": "Engin Akyurt",
+   "source": "Pexels",
+   "url": "https://www.pexels.com/photo/white-bed-sheet-set-2736388/",
+   "title": "White Bed Sheet Set"
+  }
+ },
+ "galentine-table": {
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "width": 2600,
+  "height": 1462,
+  "ratio": 0.56231,
+  "credit": {
+   "by": "Jilly Noble",
+   "source": "Pexels",
+   "url": "https://www.pexels.com/photo/festive-craft-night-table-decor-with-pink-roses-36126001/",
+   "title": "Festive Craft Night Table Decor with Pink Roses"
+  }
+ },
+ "socks-fire": {
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1800,
+  "height": 1012,
+  "ratio": 0.56222,
+  "credit": {
+   "by": "Taryn Elliott",
+   "source": "Pexels",
+   "url": "https://www.pexels.com/photo/person-wearing-gray-and-white-socks-near-brown-fireplace-4231477/",
+   "title": "Person Wearing Gray and White Socks Near Brown Fireplace"
+  }
  }
 }

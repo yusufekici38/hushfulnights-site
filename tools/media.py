@@ -59,6 +59,17 @@ CREDITS = {
     "pexels-29677266.jpg": ("Cozy Tea Setting with Candlelight and Rainy Window", "blogrosse", "https://www.pexels.com/photo/cozy-tea-setting-with-candlelight-and-rainy-window-29677266/"),
     "pexels-6862113.jpg": ("A Book and a Lamp on a Bedside Table", "cottonbro studio", "https://www.pexels.com/photo/a-book-and-a-lamp-on-a-bedside-table-6862113/"),
     "pexels-5968800.jpg": ("Black Lamp Beside a Bed", "LZ Jian", "https://www.pexels.com/photo/black-lamp-beside-a-bed-5968800/"),
+    # added 29.12.2026 for the hotel bedroom, Galentine's and always-cold guides
+    "pexels-2736388.jpg": ("White Bed Sheet Set", "Engin Akyurt", "https://www.pexels.com/photo/white-bed-sheet-set-2736388/"),
+    "pexels-14690432.jpg": ("Delicious Breakfast on Bed", "Consuelo Borroni", "https://www.pexels.com/photo/delicious-breakfast-on-bed-14690432/"),
+    "pexels-13316618.jpg": ("White Bed in the Bedroom", "Claudia Schmalz", "https://www.pexels.com/photo/white-bed-in-the-bedroom-13316618/"),
+    "pexels-18071824.jpg": ("Breakfast on Bed", "Jaycee300s", "https://www.pexels.com/photo/breakfast-on-bed-18071824/"),
+    "pexels-4231477.jpg": ("Person Wearing Gray and White Socks Near Brown Fireplace", "Taryn Elliott", "https://www.pexels.com/photo/person-wearing-gray-and-white-socks-near-brown-fireplace-4231477/"),
+    "pexels-1866761.jpg": ("Person Holding Coffee Filled Mug", "Lisa Fotios", "https://www.pexels.com/photo/person-holding-coffee-filled-mug-1866761/"),
+    "pexels-36077575.jpg": ("Cozy Winter Gathering with Hot Chocolate", "Nada Mohamed", "https://www.pexels.com/photo/cozy-winter-gathering-with-hot-chocolate-36077575/"),
+    "pexels-36126001.jpg": ("Festive Craft Night Table Decor with Pink Roses", "Jilly Noble", "https://www.pexels.com/photo/festive-craft-night-table-decor-with-pink-roses-36126001/"),
+    "pexels-36126007.jpg": ("Creative Galentine's Craft Night with Pink Roses", "Jilly Noble", "https://www.pexels.com/photo/creative-galentine-s-craft-night-with-pink-roses-36126007/"),
+    "pexels-6668297.jpg": ("Pillows and Blankets in Indoor Tent", "cottonbro studio", "https://www.pexels.com/photo/pillows-and-blankets-in-indoor-tent-6668297/"),
 }
 
 # Site images cut from stock photos (16:9). key: (file, focal x, focal y, zoom)
@@ -68,6 +79,9 @@ STOCK_STILLS = {
     "bedroom-lamp":      ("pexels-31567419.jpg", 0.55, 0.55, 1.0),
     "bedroom-night":     ("pexels-28500445.jpg", 0.55, 0.45, 1.0),
     "tea-candles":       ("pexels-36419031.jpg", 0.50, 0.62, 1.0),
+    "hotel-bed":         ("pexels-2736388.jpg", 0.42, 0.50, 1.0),
+    "galentine-table":   ("pexels-36126001.jpg", 0.55, 0.40, 1.0),
+    "socks-fire":        ("pexels-4231477.jpg", 0.50, 0.57, 1.0),
 }
 
 SOURCES = {

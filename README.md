@@ -9,7 +9,7 @@ Site içeriği İngilizce (ABD kitlesi), bu not Türkçe.
 | Yol | Ne var |
 |---|---|
 | `site.yaml` | **Tek ayar dosyası**: alan adı, Amazon tracking ID, ifşa metinleri, iletişim e-postası, sosyal linkler, kategoriler, ana sayfa sıralaması |
-| `content/guides/*.md` | 10 rehber (front matter + Markdown) |
+| `content/guides/*.md` | 13 rehber (front matter + Markdown) |
 | `content/pages/*.md` | About, Affiliate Disclosure, Privacy, Terms, Contact |
 | `data/products.yaml` | Sitede gösterilen ürünler: ASIN, ad, tür, ikon ve `facts` (üreticinin kendi sayfasından doğrulanmış kısa bilgiler, kimlikli). Fiyat/yıldız/yorum alanı **yok**. Kart metinleri burada değil, her rehberin kendi front matter'ında |
 | `data/videos.yaml` | Hushful videoları: YouTube ID, yayın saati, poster görseli |
@@ -138,7 +138,7 @@ related: [slug1, slug2, slug3]
 
 ## Ürün ekleme
 
-`data/products.yaml` içine yeni bir anahtar ekleyin: `asin`, `name`, `type`, `icon` (mask, earplugs, fan, sunrise, blanket, throw, saltlamp, diffuser, necklight, candles, sleepphones, book, popcorn, cards, journal) ve `facts` (kimlik: metin; üreticinin sayfasında doğrulanmış, "the maker lists…" diliyle). Kart metinleri (`pick`, `why`, `good_for`, `consider`) ürünün geçtiği her rehberde ayrı yazılır. Kitaplar için `format: Paperback/Hardcover`. Yeni ikon gerekirse `tools/icons.py` içindeki `ART` sözlüğüne 64×64 çizgi çizimi ekleyin.
+`data/products.yaml` içine yeni bir anahtar ekleyin: `asin`, `name`, `type`, `icon` (mask, earplugs, fan, sunrise, blanket, throw, saltlamp, diffuser, necklight, candles, sleepphones, book, popcorn, cards, journal, robe, pillow, readingpillow, tray, carafe, mug, neckpillow, smores, heatedthrow, heatedpad, wearable) ve `facts` (kimlik: metin; üreticinin sayfasında doğrulanmış, "the maker lists…" diliyle). Kart metinleri (`pick`, `why`, `good_for`, `consider`) ürünün geçtiği her rehberde ayrı yazılır. Kitaplar için `format: Paperback/Hardcover`. Yeni ikon gerekirse `tools/icons.py` içindeki `ART` sözlüğüne 64×64 çizgi çizimi ekleyin.
 
 ## Videolar ve prömiyerler
 

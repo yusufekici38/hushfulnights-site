@@ -218,4 +218,4 @@ If you go to bed at different times, the later person runs a quieter version: a 
 
 If your night begins at eight in the morning, the ritual moves with it. Run the same stages in the same order once you are home, with the curtains drawn and the mask doing the work that darkness usually does. A warm drink, a few pages and a familiar sound can make a bright morning feel like evening, at least inside the bedroom.
 
-Whatever shape yours takes, keep the order the same each night, until the routine itself becomes the signal that the day is done.
+Whatever shape yours takes, keep the order the same each night, until the routine itself becomes the signal that the day is done. If you would like the room to be ready before the hour begins, borrow the hotel turndown from our guide on [how to make your bedroom feel like a hotel](guide:hotel-bedroom-at-home).

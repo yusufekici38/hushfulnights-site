@@ -193,4 +193,4 @@ This Philips lamp brightens gradually before your alarm time, so the room moves 
 
 [[product sunrise]]
 
-Turn off the big light, bring the rest down low and warm, cover the little lights, and the room starts to look like a quiet evening. For a full routine built around it, see our [cozy evening routine](guide:evening-wind-down-ritual).
+Turn off the big light, bring the rest down low and warm, cover the little lights, and the room starts to look like a quiet evening. For a full routine built around it, see our [cozy evening routine](guide:evening-wind-down-ritual). To give the rest of the bedroom the same calm, from the pillows to the nightstand, see [how to make your bedroom feel like a hotel](guide:hotel-bedroom-at-home).

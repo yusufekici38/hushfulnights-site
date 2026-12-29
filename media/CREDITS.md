@@ -8,7 +8,7 @@ Hepsi Pexels'ten, **Pexels License** ile: https://www.pexels.com/license/ (28.12
 
 - İzin verilen: "All photos and videos on Pexels are free to use." · "Attribution is not required." · "You can modify the photos and videos from Pexels." Pexels Terms of Service §5: "...use, copy, modify or adapt the Content for commercial or non-commercial purposes".
 - Yasak olanlar: tanınabilir kişileri kötü göstermek; değiştirilmemiş kopyayı satmak; görseldeki kişi ya da markanın bizi desteklediğini ima etmek; başka stok sitelerinde yeniden dağıtmak; ticari marka/logo olarak kullanmak. Terms §5: görselde marka/logo varsa mal ve hizmetle ilgili ticari kullanım yapılamaz.
-- Kontrol: seçilen 13 fotoğrafın hiçbirinde tanınabilir yüz, marka logosu ya da okunabilir marka yazısı yok (kontakt sayfalarında gözle bakıldı). Hiçbiri sitedeki Amazon ürünlerini göstermiyor. Amazon görseli kullanılmadı.
+- Kontrol: seçilen 23 fotoğrafın (13'ü 28.12'de, 10'u 29.12'de eklendi) hiçbirinde tanınabilir yüz, marka logosu ya da okunabilir marka yazısı yok (kontakt sayfalarında gözle bakıldı). Hiçbiri sitedeki Amazon ürünlerini göstermiyor. Amazon görseli kullanılmadı.
 - Atıf zorunlu değil, ama sitede rehber kapak fotoğraflarının altında "Photo: <fotoğrafçı> on Pexels" yazıyor (dürüstlük için).
 
 Orijinaller `media/src/stock/` klasöründe (Pexels CDN'den `?w=1600–3000` ile indirildi). İşleme: `tools/media.py` (`STOCK_STILLS` ve rehberlerin `pins:` listesi).
@@ -30,6 +30,16 @@ Orijinaller `media/src/stock/` klasöründe (Pexels CDN'den `?w=1600–3000` ile
 | `pexels-29677266.jpg` | Cozy Tea Setting with Candlelight and Rainy Window | blogrosse | https://www.pexels.com/photo/cozy-tea-setting-with-candlelight-and-rainy-window-29677266/ | pin `evening-wind-down-ritual/evening-wind-down-ritual-a.jpg`; pin `evening-wind-down-ritual/evening-wind-down-ritual-c.jpg` |
 | `pexels-6862113.jpg` | A Book and a Lamp on a Bedside Table | cottonbro studio | https://www.pexels.com/photo/a-book-and-a-lamp-on-a-bedside-table-6862113/ | pin `bedtime-books-that-spark-wonder/bedtime-books-that-spark-wonder-a.jpg`; pin `bedtime-books-that-spark-wonder/bedtime-books-that-spark-wonder-c.jpg` |
 | `pexels-5968800.jpg` | Black Lamp Beside a Bed | LZ Jian | https://www.pexels.com/photo/black-lamp-beside-a-bed-5968800/ | pin `white-noise-machine-vs-sound-videos/white-noise-machine-vs-sound-videos-a.jpg`; pin `white-noise-machine-vs-sound-videos/white-noise-machine-vs-sound-videos-c.jpg` |
+| `pexels-2736388.jpg` | White Bed Sheet Set | Engin Akyurt | https://www.pexels.com/photo/white-bed-sheet-set-2736388/ | site görseli `hotel-bed` (16:9, AVIF/WebP/JPG) |
+| `pexels-14690432.jpg` | Delicious Breakfast on Bed | Consuelo Borroni | https://www.pexels.com/photo/delicious-breakfast-on-bed-14690432/ | pin `hotel-bedroom-at-home/hotel-bedroom-at-home-a.jpg` |
+| `pexels-13316618.jpg` | White Bed in the Bedroom | Claudia Schmalz | https://www.pexels.com/photo/white-bed-in-the-bedroom-13316618/ | pin `hotel-bedroom-at-home/hotel-bedroom-at-home-b.jpg` |
+| `pexels-18071824.jpg` | Breakfast on Bed | Jaycee300s | https://www.pexels.com/photo/breakfast-on-bed-18071824/ | pin `hotel-bedroom-at-home/hotel-bedroom-at-home-c.jpg` |
+| `pexels-36126001.jpg` | Festive Craft Night Table Decor with Pink Roses | Jilly Noble | https://www.pexels.com/photo/festive-craft-night-table-decor-with-pink-roses-36126001/ | site görseli `galentine-table` (16:9, AVIF/WebP/JPG); pin `galentines-night-in/galentines-night-in-c.jpg` |
+| `pexels-36126007.jpg` | Creative Galentine's Craft Night with Pink Roses | Jilly Noble | https://www.pexels.com/photo/creative-galentine-s-craft-night-with-pink-roses-36126007/ | pin `galentines-night-in/galentines-night-in-a.jpg` |
+| `pexels-6668297.jpg` | Pillows and Blankets in Indoor Tent | cottonbro studio | https://www.pexels.com/photo/pillows-and-blankets-in-indoor-tent-6668297/ | pin `galentines-night-in/galentines-night-in-b.jpg` |
+| `pexels-4231477.jpg` | Person Wearing Gray and White Socks Near Brown Fireplace | Taryn Elliott | https://www.pexels.com/photo/person-wearing-gray-and-white-socks-near-brown-fireplace-4231477/ | site görseli `socks-fire` (16:9, AVIF/WebP/JPG); pin `always-cold-gifts/always-cold-gifts-a.jpg` |
+| `pexels-1866761.jpg` | Person Holding Coffee Filled Mug | Lisa Fotios | https://www.pexels.com/photo/person-holding-coffee-filled-mug-1866761/ | pin `always-cold-gifts/always-cold-gifts-b.jpg` |
+| `pexels-36077575.jpg` | Cozy Winter Gathering with Hot Chocolate | Nada Mohamed | https://www.pexels.com/photo/cozy-winter-gathering-with-hot-chocolate-36077575/ | pin `always-cold-gifts/always-cold-gifts-c.jpg` |
 
 ## Yeni stok görsel eklerken
 

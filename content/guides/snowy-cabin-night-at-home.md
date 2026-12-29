@@ -160,7 +160,7 @@ A fleece throw is the light layer. Leave one over the arm of each seat so nobody
 
 [[product throw]]
 
-The heavy layer is a weighted blanket: glass beads sewn into small pockets, so the weight spreads evenly across your lap and legs. On a storm night it gives that snowed-in, nowhere-to-be feeling. The maker suggests roughly 10 percent of body weight. Like a very heavy duvet, it is not for everyone, and the maker recommends it only for ages 3 and up.
+The heavy layer is a weighted blanket: glass beads sewn into small pockets, so the weight spreads evenly across your lap and legs. On a storm night it gives that snowed-in, nowhere-to-be feeling. The maker suggests roughly 10 percent of body weight. Like a very heavy duvet, it is not for everyone, and the maker recommends it only for ages 3 and up. Shopping for someone who feels the cold more than most? See our [gifts for people who are always cold](guide:always-cold-gifts).
 
 [[product weighted]]
 

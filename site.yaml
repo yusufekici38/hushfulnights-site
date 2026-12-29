@@ -51,6 +51,9 @@ timezone_label: TRT (UTC+3)
 # --- Home page order (first = large feature card) ---------------------------
 featured:
   - valentines-cozy-night-in-gifts
+  - hotel-bedroom-at-home
+  - galentines-night-in
+  - always-cold-gifts
   - night-train-nap-kit
   - cozy-fireplace-night-in
   - snowy-cabin-night-at-home
@@ -82,7 +85,7 @@ categories:
   - slug: cozy-home
     name: Cozy Home
     seo_title: "Cozy Home Guides: Warm Light and Winter Nights In"
-    meta_description: "Cozy night-in ideas for home: warm, low lighting, a fireplace evening without a fireplace, a snowed-in winter checklist and soft layers for the sofa."
+    meta_description: "Cozy night-in ideas for home: warm, low lighting, a fireplace evening without a fireplace, a hotel-style bedroom and a snowed-in winter checklist."
     icon: home
     image: fireplace-wide
     videos: [fireplace-10h, cabin-10h]
@@ -115,11 +118,12 @@ categories:
   - slug: gifts
     name: Gifts
     seo_title: "Cozy Gift Ideas for a Night In"
-    meta_description: "Cozy gift ideas for people who love staying in: Valentine's gifts for a night in, a date-night-in box and curious nonfiction books for readers."
+    meta_description: "Cozy gift ideas for people who love staying in: Valentine's and Galentine's gifts for a night in, gifts for people who are always cold, and curious books."
     icon: gift
     image: gift-red-ribbon
     videos: [fireplace-10h]
     blurb: Cozy night-in gifts for the people who love slow evenings.
     intro: >-
       Gift ideas built around a quiet evening: warm layers, soft light and good
-      books, chosen to suit the person and the evening you have in mind.
+      books, chosen to suit the person and the evening you have in mind, whether
+      that is a date night in, a Galentine's sleepover or a friend who is always cold.

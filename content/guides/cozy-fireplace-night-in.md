@@ -187,7 +187,7 @@ A fire on the screen only feels real when the rest of the room agrees with it.
 
 ## A short plan for the evening
 
-A little shape turns a night in into an occasion. Planning it as a date? Our [cozy Valentine's Day gifts for a night in](guide:valentines-cozy-night-in-gifts) end with a date-night-in box built around an evening like this one.
+A little shape turns a night in into an occasion. Planning it as a date? Our [cozy Valentine's Day gifts for a night in](guide:valentines-cozy-night-in-gifts) end with a date-night-in box built around an evening like this one. A night with friends instead? Our [cozy Galentine's Day gifts](guide:galentines-night-in) come with a sleepover plan, s'mores included.
 
 1. **Before dark.** Check the tea light batteries, charge the book light and put the blankets out.
 2. **As it gets dark.** Overhead lights off, lamps and tea lights on, the fire on the screen with the brightness down.

@@ -185,4 +185,4 @@ Not sure your TV can switch the picture off? Look through its power or energy-sa
 
 [[video]]
 
-A fan machine and a sound video are less rivals than two tools for two parts of the evening. Choose the one that leaves you the least to manage once the light is off, and if that turns out to be a fan on the nightstand, that is a perfectly good answer.
+A fan machine and a sound video are less rivals than two tools for two parts of the evening. Choose the one that leaves you the least to manage once the light is off, and if that turns out to be a fan on the nightstand, that is a perfectly good answer. For the rest of a hotel-quiet room, see [how to make your bedroom feel like a hotel](guide:hotel-bedroom-at-home).

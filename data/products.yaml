@@ -288,3 +288,146 @@ hygge:
     idea: An introduction to hygge, the Danish idea of cozy living and togetherness
     practical: Practical ideas, from choosing the right lighting to hosting a hygge get-together
     size: 240-page hardcover
+
+# --- added 29.12.2026 for the Galentine's, hotel bedroom and always-cold guides
+#     (ASIN evidence: YENI_URUN_KANIT_2912.md)
+smores:
+  asin: B00PY05VMS
+  name: "Nostalgia Indoor Electric S'mores Maker (SMM200)"
+  type: Tabletop electric s'mores maker
+  icon: smores
+  facts:
+    trays: Four compartment trays hold the graham crackers, chocolate and marshmallows
+    forks: Comes with two stainless steel roasting forks that keep hands away from the heater
+    flameless: The heater is electric and flameless, so it only needs an outlet
+    clean: Stainless steel base, and the trays come apart for cleaning
+
+wnrs:
+  asin: B092GM9NWH
+  name: "WE'RE NOT REALLY STRANGERS Card Game"
+  type: Conversation card game for 2 to 6
+  icon: cards
+  facts:
+    levels: Three levels of questions plus wildcards, for deepening old friendships and starting new ones
+    cards: 150 questions and wildcards in the box
+    players: For 2 to 6 players; the maker also includes two pencils and a notepad
+
+bigfriendship:
+  asin: '1982111917'
+  name: "Big Friendship: How We Keep Each Other Close by Aminatou Sow and Ann Friedman"
+  type: Book · Friendship
+  format: Paperback
+  icon: book
+  facts:
+    story: Two best friends tell the story of the first decade of their friendship
+    idea: Defines a Big Friendship as a bond that lasts through new life phases, distance and emotional shifts
+    research: Draws on interviews with friends and experts
+    pages: 272-page paperback from Simon & Schuster
+
+hotelpillows:
+  asin: B01LYNW421
+  name: "Beckham Hotel Collection Down Alternative Pillows (Standard/Queen, set of 2)"
+  type: Hotel-style bed pillows
+  icon: pillow
+  facts:
+    cover: A 250 thread count cotton cover over a down-alternative fiber fill
+    loft: The maker says they are overfilled for a plush loft of about 8 inches
+    wash: Machine washable and can be tumble-dried, per the maker
+    set: Sold as a set of two in Standard/Queen size
+
+robe:
+  asin: B01GD6JJLU
+  name: "Linum Home Textiles Waffle Weave Bathrobe (unisex, White, L/XL)"
+  type: Waffle-weave cotton robe
+  icon: robe
+  facts:
+    cotton: 100% Turkish cotton in a waffle weave
+    pockets: Two patch pockets and a matching belt
+    wash: Machine washable
+    size: Comes in Small/Medium and Large/X-Large; the maker lists the Large/X-Large at 49 in long
+
+bedtray:
+  asin: B002DPQ47S
+  name: "Lipper International Bamboo Bed Tray with Folding Legs (8863)"
+  type: Bamboo breakfast-in-bed tray
+  icon: tray
+  facts:
+    bamboo: Made of bamboo
+    legs: Folding legs, so it stores flat
+    size: About 19.75 x 12 in, and 9.5 in tall with the legs open, per the maker
+    care: Hand wash with mild soap; the maker says no dishwasher
+
+readingpillow:
+  asin: B0733ZCSR9
+  name: "Milliard Shredded Memory Foam Reading Pillow with Arms (Large, Grey)"
+  type: Reading pillow with arms
+  icon: readingpillow
+  facts:
+    foam: Filled with shredded memory foam
+    size: About 18 x 15 x 11 in, per the maker
+    cover: Zippered velour cover that comes off for the washing machine, plus a carry handle
+    expand: The maker says to allow 24 to 48 hours for it to fully expand after unpacking
+
+carafe:
+  asin: B008GOZP8Y
+  name: "Godinger Dublin Crystal Bedside Night Carafe with Tumbler"
+  type: Bedside water carafe with glass
+  icon: carafe
+  facts:
+    lid: A matching glass doubles as the lid
+    crystal: Unleaded crystal with a cut pattern that catches the light
+    wash: The maker recommends washing it by hand
+
+heatedthrow:
+  asin: B0BZR6YBHK
+  name: "Bedsure Heated Throw Blanket, Flannel and Sherpa (50 x 60 in, Grey)"
+  type: Electric heated throw
+  icon: heatedthrow
+  facts:
+    settings: Six heat settings and six timer options, from 1 to 10 hours
+    shutoff: A default 8-hour automatic shut-off, and the maker lists ETL and FCC certification
+    fabric: Flannel on one side and sherpa on the other
+    wash: Machine washable on a gentle cycle, and it works as a regular throw when unplugged
+
+wearable:
+  asin: B09Z2S2ZCR
+  name: "Bedsure Sherpa Fleece Wearable Blanket Hoodie (Standard)"
+  type: Wearable blanket hoodie
+  icon: wearable
+  facts:
+    lining: Soft flannel outside with a sherpa lining inside
+    pockets: Deep side pockets and ribbed cuffs that keep cold air out of the sleeves
+    sizes: Sold in Kids, Small, Standard and Oversize, in several colors
+    wash: Machine washable
+
+heatedpad:
+  asin: B0D5QHDQBH
+  name: "Bedsure Heated Mattress Pad (Queen, 60 x 80 in)"
+  type: Electric heated mattress pad
+  icon: heatedpad
+  facts:
+    settings: Ten heat levels and a choice of timer settings
+    dual: Queen and larger sizes have dual controls, so each side of the bed has its own setting
+    shutoff: A default 8-hour automatic shut-off, and the maker lists ETL and FCC certification
+    fit: Stretches to fit mattresses up to 18 in deep
+
+ember:
+  asin: B0HJ9BDL5G
+  name: "Ember Mug 3 Temperature Control Smart Mug (14 oz, Black)"
+  type: Heated smart mug
+  icon: mug
+  facts:
+    capacity: Holds 14 oz
+    warm: The maker says it keeps a drink warm for over 3 hours with the included sliding lid, or 80 minutes without it, and all day on its coaster
+    material: Stainless steel with a ceramic-coated interior
+    dishwasher: Top-rack dishwasher safe; the charging coaster and cable stay out of the dishwasher
+
+neckpillow:
+  asin: B079X5FTZR
+  name: "Cabeau Evolution S3 Travel Neck Pillow (Jet Black)"
+  type: Travel neck pillow
+  icon: neckpillow
+  facts:
+    straps: Straps wrap around the seat's headrest to hold the pillow in place
+    bag: Packs into its own travel bag at about a third of its size
+    cover: The cover comes off for a cool machine wash

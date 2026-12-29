@@ -235,7 +235,7 @@ Valentine's Day 2027 falls on a Sunday, February 14: an easy day to stay in. The
 
 ## For the one who is always cold
 
-They reach for the sofa blanket before they take their coat off. If they already love a heavy duvet, a weighted blanket is the indulgent choice. If you are unsure, a light fleece throw is easier to get right.
+They reach for the sofa blanket before they take their coat off. If they already love a heavy duvet, a weighted blanket is the indulgent choice. If you are unsure, a light fleece throw is easier to get right. More ideas, from a heated throw to a mug that keeps tea warm, are in our [gifts for people who are always cold](guide:always-cold-gifts).
 
 [[product weighted]]
 
@@ -296,7 +296,7 @@ Add one idea from above and something to eat or drink, then write the plan on a 
 - **8:00 pm.** Tea lights on, fire on the screen, popcorn or poems.
 - **Later.** Wherever the evening goes.
 
-Valentine's Day 2027 is also Super Bowl Sunday. If one of you will be watching, build the plan around the game rather than against it: popcorn and the throw on the sofa while it is on, tea lights and poems once it ends.
+Valentine's Day 2027 is also Super Bowl Sunday. If one of you will be watching, build the plan around the game rather than against it: popcorn and the throw on the sofa while it is on, tea lights and poems once it ends. Or keep Saturday, February 13, for friends: our [cozy Galentine's Day gifts](guide:galentines-night-in) come with a sleepover plan.
 
 Earlier in the day, charge the book light and put fresh batteries in the tea lights. After dark, switch off the overhead lights and play a fire on the TV with the brightness well down. Our [cozy fireplace night in](guide:cozy-fireplace-night-in) guide covers the settings.
 

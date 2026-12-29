@@ -162,7 +162,7 @@ Regular earbuds are uncomfortable the moment your head leans against anything. S
 
 Temperature on night journeys swings. A train compartment can be stuffy at ten and chilly at three; buses run the air conditioning hard; planes cool down noticeably once the lights dim. Being slightly cold is one of the most common reasons people wake up in a seat.
 
-A light fleece throw is the most flexible answer. Draped over your knees it is a blanket; folded behind your lower back it is a cushion; wrapped around your shoulders it softens the hard edge of a window frame. It also means you are not relying on whatever the operator hands out.
+A light fleece throw is the most flexible answer. Draped over your knees it is a blanket; folded behind your lower back it is a cushion; wrapped around your shoulders it softens the hard edge of a window frame. It also means you are not relying on whatever the operator hands out. If you are the one who is cold on every trip, our [gifts for people who are always cold](guide:always-cold-gifts) include a travel neck pillow that straps to the seat and a wearable blanket for the evening you get home.
 
 [[product throw]]
 
